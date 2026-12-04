@@ -38,14 +38,14 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 43,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1314,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 43,
+    "host": false
    },
    {
     "name": "George Kurtz",
@@ -99,11 +99,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 173,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1618,
     "host": true
@@ -112,6 +107,11 @@
     "name": "Chamath Palihapitiya",
     "dur": 1588,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 173,
+    "host": false
    },
    {
     "name": "David Friedberg",
@@ -235,11 +235,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 1,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1170,
     "host": true
@@ -258,6 +253,11 @@
     "name": "Chamath Palihapitiya",
     "dur": 958,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 1,
+    "host": false
    }
   ],
   "guests": [
@@ -553,16 +553,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 1,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 2281,
     "host": true
@@ -571,6 +561,11 @@
     "name": "Chamath Palihapitiya",
     "dur": 1384,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 153,
+    "host": false
    },
    {
     "name": "Nikesh Arora",
@@ -584,14 +579,19 @@
    },
    {
     "name": null,
-    "dur": 153,
+    "dur": 7,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 1,
     "host": false
    }
   ],
   "guests": [
    null,
-   null,
    "Nikesh Arora",
+   null,
    null
   ],
   "pai": "vdz3u0XRKp3",
@@ -636,14 +636,19 @@
   ],
   "speakers": [
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 272,
+    "name": "David Sacks",
+    "dur": 275,
     "host": true
    },
    {
     "name": "Arvind Krishna",
     "dur": 935,
     "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 272,
+    "host": true
    },
    {
     "name": "Nikesh Arora",
@@ -654,11 +659,6 @@
     "name": null,
     "dur": 3,
     "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 275,
-    "host": true
    }
   ],
   "guests": [
@@ -708,11 +708,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 1,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 565,
     "host": true
@@ -721,11 +716,16 @@
     "name": "Dylan Field",
     "dur": 1798,
     "host": false
+   },
+   {
+    "name": null,
+    "dur": 1,
+    "host": false
    }
   ],
   "guests": [
-   null,
-   "Dylan Field"
+   "Dylan Field",
+   null
   ],
   "pai": "fjAMYRu1aRd",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/fjAMYRu1aRd/transcript-189abcb0.json",
@@ -930,11 +930,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 39,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1377,
     "host": true
@@ -958,6 +953,11 @@
     "name": "David Friedberg",
     "dur": 1447,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 39,
+    "host": false
    }
   ],
   "guests": [
@@ -1009,16 +1009,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 22,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 12,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1095,
     "host": true
@@ -1037,6 +1027,16 @@
     "name": "Chamath Palihapitiya",
     "dur": 1101,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 22,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 12,
+    "host": false
    }
   ],
   "guests": [
@@ -1135,11 +1135,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 33,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 472,
     "host": true
@@ -1153,11 +1148,16 @@
     "name": "David Friedberg",
     "dur": 373,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 33,
+    "host": false
    }
   ],
   "guests": [
-   null,
-   "Daniel Ek"
+   "Daniel Ek",
+   null
   ],
   "pai": "XB9TdPYPu4q",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/XB9TdPYPu4q/transcript-7c353f17.json",
@@ -1915,11 +1915,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 17,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1774,
     "host": true
@@ -1938,6 +1933,11 @@
     "name": "David Friedberg",
     "dur": 1289,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 17,
+    "host": false
    }
   ],
   "guests": [
@@ -2488,11 +2488,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 1354,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1315,
     "host": true
@@ -2511,6 +2506,11 @@
     "name": "David Sacks",
     "dur": 1077,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 1354,
+    "host": false
    }
   ],
   "guests": [
@@ -2635,11 +2635,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 46,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1847,
     "host": true
@@ -2658,6 +2653,11 @@
     "name": "David Sacks",
     "dur": 1312,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 46,
+    "host": false
    }
   ],
   "guests": [
@@ -2889,16 +2889,6 @@
     "host": true
    },
    {
-    "name": null,
-    "dur": 47,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 31,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1241,
     "host": true
@@ -2912,6 +2902,16 @@
     "name": "David Sacks",
     "dur": 1636,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 47,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 31,
+    "host": false
    }
   ],
   "guests": [
@@ -3149,23 +3149,23 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 20,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 2106,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1328,
-    "host": true
+    "name": null,
+    "dur": 49,
+    "host": false
    },
    {
     "name": "David Sacks",
     "dur": 1672,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1328,
     "host": true
    },
    {
@@ -3175,7 +3175,7 @@
    },
    {
     "name": null,
-    "dur": 49,
+    "dur": 20,
     "host": false
    }
   ],
@@ -3422,16 +3422,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 11,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1369,
     "host": true
@@ -3450,6 +3440,16 @@
     "name": "Chamath Palihapitiya",
     "dur": 861,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 11,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 6,
+    "host": false
    }
   ],
   "guests": [
@@ -3583,6 +3583,16 @@
     "host": true
    },
    {
+    "name": "Dan Dreyfus",
+    "dur": 792,
+    "host": false
+   },
+   {
+    "name": "Kyle Samani",
+    "dur": 666,
+    "host": false
+   },
+   {
     "name": "Aaron Cowen",
     "dur": 570,
     "host": false
@@ -3598,27 +3608,17 @@
     "host": true
    },
    {
-    "name": "Kyle Samani",
-    "dur": 666,
-    "host": false
-   },
-   {
     "name": "Gavin Baker",
     "dur": 261,
-    "host": false
-   },
-   {
-    "name": "Dan Dreyfus",
-    "dur": 792,
     "host": false
    }
   ],
   "guests": [
+   "Dan Dreyfus",
+   "Kyle Samani",
    "Aaron Cowen",
    "Oleg Nodelman",
-   "Kyle Samani",
-   "Gavin Baker",
-   "Dan Dreyfus"
+   "Gavin Baker"
   ],
   "pai": "2gVUxnZpa33",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/2gVUxnZpa33/transcript-0d43c114.json",
@@ -3685,13 +3685,13 @@
     "host": false
    },
    {
-    "name": "David Sacks",
-    "dur": 125,
+    "name": "Chamath Palihapitiya",
+    "dur": 172,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 104,
+    "name": "David Sacks",
+    "dur": 125,
     "host": true
    },
    {
@@ -3700,8 +3700,8 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 172,
+    "name": "David Friedberg",
+    "dur": 104,
     "host": true
    }
   ],
@@ -3760,6 +3760,11 @@
   ],
   "speakers": [
    {
+    "name": null,
+    "dur": 3,
+    "host": false
+   },
+   {
     "name": "Dan Dreyfus",
     "dur": 1190,
     "host": false
@@ -3770,24 +3775,19 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 34,
+    "name": "Chamath Palihapitiya",
+    "dur": 83,
     "host": true
    },
    {
-    "name": null,
-    "dur": 3,
-    "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 83,
+    "name": "David Friedberg",
+    "dur": 34,
     "host": true
    }
   ],
   "guests": [
-   "Dan Dreyfus",
-   null
+   null,
+   "Dan Dreyfus"
   ],
   "pai": "uQ4u6TczrGi",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/uQ4u6TczrGi/transcript-6ec91f1a.json",
@@ -3839,6 +3839,11 @@
   ],
   "speakers": [
    {
+    "name": null,
+    "dur": 10,
+    "host": false
+   },
+   {
     "name": "Bill Maris",
     "dur": 1296,
     "host": false
@@ -3849,18 +3854,13 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 83,
+    "name": "David Friedberg",
+    "dur": 141,
     "host": true
    },
    {
-    "name": null,
-    "dur": 10,
-    "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 141,
+    "name": "Chamath Palihapitiya",
+    "dur": 83,
     "host": true
    },
    {
@@ -3870,8 +3870,8 @@
    }
   ],
   "guests": [
-   "Bill Maris",
-   null
+   null,
+   "Bill Maris"
   ],
   "pai": "1x1ESWb5FV6",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/1x1ESWb5FV6/transcript-2d150a5e.json",
@@ -4001,6 +4001,11 @@
   ],
   "speakers": [
    {
+    "name": "Brad Gerstner",
+    "dur": 541,
+    "host": true
+   },
+   {
     "name": "Gavin Baker",
     "dur": 557,
     "host": false
@@ -4011,18 +4016,13 @@
     "host": false
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 339,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 498,
     "host": true
    },
    {
-    "name": "Brad Gerstner",
-    "dur": 541,
+    "name": "Chamath Palihapitiya",
+    "dur": 339,
     "host": true
    }
   ],
@@ -4087,13 +4087,13 @@
     "host": false
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 196,
+    "name": "Brad Gerstner",
+    "dur": 346,
     "host": true
    },
    {
-    "name": "Brad Gerstner",
-    "dur": 346,
+    "name": "Chamath Palihapitiya",
+    "dur": 196,
     "host": true
    }
   ],
@@ -4147,14 +4147,14 @@
   ],
   "speakers": [
    {
-    "name": "Dan Loeb",
-    "dur": 1463,
+    "name": null,
+    "dur": 9,
     "host": false
    },
    {
-    "name": "David Friedberg",
-    "dur": 47,
-    "host": true
+    "name": "Dan Loeb",
+    "dur": 1463,
+    "host": false
    },
    {
     "name": "Jason Calacanis",
@@ -4167,19 +4167,19 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 55,
+    "name": "David Friedberg",
+    "dur": 47,
     "host": true
    },
    {
-    "name": null,
-    "dur": 9,
-    "host": false
+    "name": "David Sacks",
+    "dur": 55,
+    "host": true
    }
   ],
   "guests": [
-   "Dan Loeb",
-   null
+   null,
+   "Dan Loeb"
   ],
   "pai": "ACKsIOiGSmZ",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/ACKsIOiGSmZ/transcript-fb330db9.json",
@@ -4320,13 +4320,13 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 68,
+    "name": "David Friedberg",
+    "dur": 124,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 124,
+    "name": "David Sacks",
+    "dur": 68,
     "host": true
    }
   ],
@@ -4383,11 +4383,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 80,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 114,
     "host": true
@@ -4411,11 +4406,16 @@
     "name": "David Friedberg",
     "dur": 55,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 80,
+    "host": false
    }
   ],
   "guests": [
-   null,
-   "Sarah Friar"
+   "Sarah Friar",
+   null
   ],
   "pai": "LGwzl7T1Uek",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/LGwzl7T1Uek/transcript-2b325b2b.json",
@@ -4463,11 +4463,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 2130,
     "host": true
@@ -4491,11 +4486,16 @@
     "name": null,
     "dur": 26,
     "host": false
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
    }
   ],
   "guests": [
-   null,
    "Bill Gurley",
+   null,
    null
   ],
   "pai": "VPLQDSmd6A9",
@@ -4552,16 +4552,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 23,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1901,
     "host": true
@@ -4580,12 +4570,22 @@
     "name": "David Friedberg",
     "dur": 736,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 23,
+    "host": false
    }
   ],
   "guests": [
+   "Gavin Baker",
    null,
-   null,
-   "Gavin Baker"
+   null
   ],
   "pai": "c3e2UilbqRy",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/c3e2UilbqRy/transcript-4522a44f.json",
@@ -4718,6 +4718,11 @@
   ],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 799,
+    "host": true
+   },
+   {
     "name": "Chase Koch",
     "dur": 1897,
     "host": false
@@ -4726,11 +4731,6 @@
     "name": "Charles Koch",
     "dur": 2922,
     "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 799,
-    "host": true
    }
   ],
   "guests": [
@@ -4791,14 +4791,14 @@
   ],
   "speakers": [
    {
-    "name": "Spencer Pratt",
-    "dur": 3430,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 790,
     "host": true
+   },
+   {
+    "name": "Spencer Pratt",
+    "dur": 3430,
+    "host": false
    }
   ],
   "guests": [
@@ -4850,11 +4850,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 29,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1473,
     "host": true
@@ -4873,6 +4868,11 @@
     "name": "Brad Gerstner",
     "dur": 1005,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 29,
+    "host": false
    }
   ],
   "guests": [
@@ -4932,16 +4932,6 @@
   ],
   "speakers": [
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 794,
-    "host": true
-   },
-   {
-    "name": null,
-    "dur": 111,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 1086,
     "host": true
@@ -4953,13 +4943,23 @@
    },
    {
     "name": null,
-    "dur": 31,
+    "dur": 111,
     "host": false
    },
    {
     "name": "David Sacks",
     "dur": 1172,
     "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 794,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 31,
+    "host": false
    }
   ],
   "guests": [
@@ -5076,8 +5076,8 @@
   ],
   "speakers": [
    {
-    "name": "David Sacks",
-    "dur": 1320,
+    "name": "Chamath Palihapitiya",
+    "dur": 1044,
     "host": true
    },
    {
@@ -5086,13 +5086,13 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1044,
+    "name": "David Friedberg",
+    "dur": 1300,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1300,
+    "name": "David Sacks",
+    "dur": 1320,
     "host": true
    }
   ],
@@ -5229,6 +5229,11 @@
   ],
   "speakers": [
    {
+    "name": "Chamath Palihapitiya",
+    "dur": 936,
+    "host": true
+   },
+   {
     "name": "Brad Gerstner",
     "dur": 1270,
     "host": true
@@ -5236,11 +5241,6 @@
    {
     "name": "Jason Calacanis",
     "dur": 1856,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1058,
     "host": true
    },
    {
@@ -5254,6 +5254,11 @@
     "host": false
    },
    {
+    "name": "David Sacks",
+    "dur": 1058,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 5,
     "host": false
@@ -5262,11 +5267,6 @@
     "name": null,
     "dur": 18,
     "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 936,
-    "host": true
    }
   ],
   "guests": [
@@ -5457,11 +5457,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 40,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1620,
     "host": true
@@ -5475,6 +5470,11 @@
     "name": "David Friedberg",
     "dur": 1313,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 40,
+    "host": false
    }
   ],
   "guests": [
@@ -5530,6 +5530,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1512,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1398,
     "host": true
@@ -5542,11 +5547,6 @@
    {
     "name": "David Friedberg",
     "dur": 771,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1512,
     "host": true
    }
   ],
@@ -5601,14 +5601,14 @@
   ],
   "speakers": [
    {
-    "name": "Bryan Johnson",
-    "dur": 1494,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 742,
     "host": true
+   },
+   {
+    "name": "Bryan Johnson",
+    "dur": 1494,
+    "host": false
    }
   ],
   "guests": [
@@ -5656,13 +5656,13 @@
   ],
   "speakers": [
    {
-    "name": "Michael Intrator",
-    "dur": 1468,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 2260,
+    "host": true
    },
    {
-    "name": "Aravind Srinivas",
-    "dur": 1100,
+    "name": "Michael Intrator",
+    "dur": 1468,
     "host": false
    },
    {
@@ -5671,9 +5671,9 @@
     "host": false
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 2260,
-    "host": true
+    "name": "Aravind Srinivas",
+    "dur": 1100,
+    "host": false
    },
    {
     "name": "Arthur Mensch",
@@ -5683,8 +5683,8 @@
   ],
   "guests": [
    "Michael Intrator",
-   "Aravind Srinivas",
    null,
+   "Aravind Srinivas",
    "Arthur Mensch"
   ],
   "pai": "xhZWgNnOaGO",
@@ -5820,9 +5820,19 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 526,
+    "host": true
+   },
+   {
     "name": "Jensen Huang",
     "dur": 2552,
     "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 373,
+    "host": true
    },
    {
     "name": "David Friedberg",
@@ -5832,16 +5842,6 @@
    {
     "name": "Brad Gerstner",
     "dur": 243,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 373,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 526,
     "host": true
    }
   ],
@@ -5902,14 +5902,14 @@
   ],
   "speakers": [
    {
-    "name": "John Fetterman",
-    "dur": 2079,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 586,
     "host": true
+   },
+   {
+    "name": "John Fetterman",
+    "dur": 2079,
+    "host": false
    }
   ],
   "guests": [
@@ -5969,6 +5969,11 @@
   ],
   "speakers": [
    {
+    "name": null,
+    "dur": 85,
+    "host": false
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 676,
     "host": true
@@ -5992,17 +5997,12 @@
     "name": "Brad Gerstner",
     "dur": 355,
     "host": true
-   },
-   {
-    "name": null,
-    "dur": 85,
-    "host": false
    }
   ],
   "guests": [
+   null,
    "Travis Kalanick",
-   "Michael Dell",
-   null
+   "Michael Dell"
   ],
   "pai": "9DfDbbF2VQs",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/9DfDbbF2VQs/transcript-2705b33b.json",
@@ -6050,6 +6050,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1367,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1285,
     "host": true
@@ -6073,11 +6078,6 @@
     "name": "Sam Altman",
     "dur": 22,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1367,
-    "host": true
    }
   ],
   "guests": [
@@ -6427,11 +6427,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 20,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1702,
     "host": true
@@ -6450,6 +6445,11 @@
     "name": "David Sacks",
     "dur": 1307,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 20,
+    "host": false
    }
   ],
   "guests": [
@@ -6501,6 +6501,11 @@
   ],
   "speakers": [
    {
+    "name": "David Sacks",
+    "dur": 1455,
+    "host": true
+   },
+   {
     "name": "Michael Tracey",
     "dur": 3586,
     "host": false
@@ -6509,11 +6514,6 @@
     "name": "Saagar Enjeti",
     "dur": 915,
     "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1455,
-    "host": true
    },
    {
     "name": "Kevin Bass",
@@ -6576,6 +6576,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1650,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 796,
     "host": true
@@ -6609,11 +6614,6 @@
     "name": null,
     "dur": 10,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1650,
-    "host": true
    }
   ],
   "guests": [
@@ -6734,6 +6734,16 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1589,
+    "host": true
+   },
+   {
+    "name": "Brad Gerstner",
+    "dur": 954,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1065,
     "host": true
@@ -6747,16 +6757,6 @@
     "name": null,
     "dur": 19,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1589,
-    "host": true
-   },
-   {
-    "name": "Brad Gerstner",
-    "dur": 954,
-    "host": true
    }
   ],
   "guests": [
@@ -6804,6 +6804,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1720,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 596,
     "host": true
@@ -6832,11 +6837,6 @@
     "name": null,
     "dur": 42,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1720,
-    "host": true
    }
   ],
   "guests": [
@@ -7154,8 +7154,13 @@
   ],
   "speakers": [
    {
-    "name": "David Friedberg",
-    "dur": 1138,
+    "name": "Jason Calacanis",
+    "dur": 1202,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 894,
     "host": true
    },
    {
@@ -7164,18 +7169,13 @@
     "host": false
    },
    {
+    "name": "David Friedberg",
+    "dur": 1138,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 776,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1202,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 894,
     "host": true
    }
   ],
@@ -7240,6 +7240,11 @@
   ],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 855,
+    "host": true
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 2003,
     "host": true
@@ -7263,11 +7268,6 @@
     "name": null,
     "dur": 6,
     "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 855,
-    "host": true
    }
   ],
   "guests": [
@@ -7552,19 +7552,14 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 27,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 96,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1337,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 27,
+    "host": false
    },
    {
     "name": "Nick Shirley",
@@ -7585,12 +7580,17 @@
     "name": "David Sacks",
     "dur": 1259,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 96,
+    "host": false
    }
   ],
   "guests": [
    null,
-   null,
-   "Nick Shirley"
+   "Nick Shirley",
+   null
   ],
   "pai": "LxG0WbSQzEM",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/LxG0WbSQzEM/transcript-4ce386e2.json",
@@ -7734,16 +7734,6 @@
   ],
   "speakers": [
    {
-    "name": "David Friedberg",
-    "dur": 1108,
-    "host": true
-   },
-   {
-    "name": null,
-    "dur": 15,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1640,
     "host": true
@@ -7757,6 +7747,16 @@
     "name": "David Sacks",
     "dur": 1566,
     "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1108,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 15,
+    "host": false
    }
   ],
   "guests": [
@@ -7870,16 +7870,6 @@
     "host": true
    },
    {
-    "name": null,
-    "dur": 26,
-    "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 982,
-    "host": true
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 899,
     "host": true
@@ -7888,6 +7878,16 @@
     "name": "David Friedberg",
     "dur": 1213,
     "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 982,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 26,
+    "host": false
    }
   ],
   "guests": [
@@ -8062,26 +8062,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 27,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 18,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 12,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1103,
     "host": true
@@ -8097,6 +8077,21 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 27,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 18,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 12,
+    "host": false
+   },
+   {
     "name": "Ben Shapiro",
     "dur": 26,
     "host": false
@@ -8105,15 +8100,20 @@
     "name": "Donald Trump",
     "dur": 16,
     "host": false
+   },
+   {
+    "name": null,
+    "dur": 6,
+    "host": false
    }
   ],
   "guests": [
    null,
    null,
    null,
-   null,
    "Ben Shapiro",
-   "Donald Trump"
+   "Donald Trump",
+   null
   ],
   "pai": "Jk00XiXCPYn",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/Jk00XiXCPYn/transcript-58343e2d.json",
@@ -8165,6 +8165,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1494,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1026,
     "host": true
@@ -8183,11 +8188,6 @@
     "name": "Sam Altman",
     "dur": 47,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1494,
-    "host": true
    },
    {
     "name": "David Friedberg",
@@ -8415,6 +8415,11 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 145,
+    "host": false
+   },
+   {
     "name": "Elon Musk",
     "dur": 3627,
     "host": false
@@ -8430,19 +8435,14 @@
     "host": true
    },
    {
-    "name": null,
-    "dur": 145,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 263,
     "host": true
    }
   ],
   "guests": [
-   "Elon Musk",
-   null
+   null,
+   "Elon Musk"
   ],
   "pai": "n7EPbxkYYdy",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/n7EPbxkYYdy/transcript-098d8a32.json",
@@ -8648,11 +8648,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1473,
     "host": true
@@ -8671,6 +8666,11 @@
     "name": "David Sacks",
     "dur": 1019,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 6,
+    "host": false
    }
   ],
   "guests": [
@@ -8798,13 +8798,13 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 53,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 828,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1097,
     "host": true
    },
    {
@@ -8818,13 +8818,13 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1097,
-    "host": true
+    "name": null,
+    "dur": 60,
+    "host": false
    },
    {
     "name": null,
-    "dur": 60,
+    "dur": 53,
     "host": false
    }
   ],
@@ -9070,11 +9070,6 @@
   ],
   "speakers": [
    {
-    "name": "Brad Gerstner",
-    "dur": 975,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1820,
     "host": true
@@ -9087,6 +9082,11 @@
    {
     "name": "David Sacks",
     "dur": 1398,
+    "host": true
+   },
+   {
+    "name": "Brad Gerstner",
+    "dur": 975,
     "host": true
    }
   ],
@@ -9654,26 +9654,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 25,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 12,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1072,
     "host": true
@@ -9689,13 +9669,33 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 25,
+    "host": false
+   },
+   {
     "name": "David Sacks",
     "dur": 1166,
     "host": true
    },
    {
+    "name": null,
+    "dur": 6,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 12,
+    "host": false
+   },
+   {
     "name": "Jimmy Kimmel",
     "dur": 70,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 6,
     "host": false
    }
   ],
@@ -9703,8 +9703,8 @@
    null,
    null,
    null,
-   null,
-   "Jimmy Kimmel"
+   "Jimmy Kimmel",
+   null
   ],
   "pai": "1nVMDfnBRYG",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/1nVMDfnBRYG/transcript-bd71c952.json",
@@ -9798,6 +9798,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1605,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 748,
     "host": true
@@ -9808,19 +9813,14 @@
     "host": true
    },
    {
-    "name": null,
-    "dur": 14,
-    "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1605,
-    "host": true
-   },
-   {
     "name": "David Sacks",
     "dur": 1675,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 14,
+    "host": false
    }
   ],
   "guests": [
@@ -10430,11 +10430,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1188,
     "host": true
@@ -10453,6 +10448,11 @@
     "name": "David Friedberg",
     "dur": 300,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 6,
+    "host": false
    }
   ],
   "guests": [
@@ -10652,6 +10652,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1434,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1377,
     "host": true
@@ -10664,11 +10669,6 @@
    {
     "name": "Chamath Palihapitiya",
     "dur": 1000,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1434,
     "host": true
    }
   ],
@@ -10769,9 +10769,9 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 96,
-    "host": false
+    "name": "David Sacks",
+    "dur": 1480,
+    "host": true
    },
    {
     "name": "Jason Calacanis",
@@ -10789,9 +10789,9 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1480,
-    "host": true
+    "name": null,
+    "dur": 96,
+    "host": false
    }
   ],
   "guests": [
@@ -10859,11 +10859,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 34,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 2327,
     "host": true
@@ -10887,13 +10882,18 @@
     "name": "Ben Shapiro",
     "dur": 1136,
     "host": false
+   },
+   {
+    "name": null,
+    "dur": 34,
+    "host": false
    }
   ],
   "guests": [
-   null,
    "Phil Deutsch",
    "Gavin Baker",
-   "Ben Shapiro"
+   "Ben Shapiro",
+   null
   ],
   "pai": "zHMR0d0yC1q",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/zHMR0d0yC1q/transcript-b72b9fd3.json",
@@ -10946,6 +10946,11 @@
     "host": true
    },
    {
+    "name": "Jason Calacanis",
+    "dur": 2192,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 836,
     "host": true
@@ -10956,6 +10961,11 @@
     "host": true
    },
    {
+    "name": "Donald Trump",
+    "dur": 38,
+    "host": false
+   },
+   {
     "name": "Sam Altman",
     "dur": 33,
     "host": false
@@ -10964,22 +10974,12 @@
     "name": "Jerome Powell",
     "dur": 24,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 2192,
-    "host": true
-   },
-   {
-    "name": "Donald Trump",
-    "dur": 38,
-    "host": false
    }
   ],
   "guests": [
+   "Donald Trump",
    "Sam Altman",
-   "Jerome Powell",
-   "Donald Trump"
+   "Jerome Powell"
   ],
   "pai": "JqUqByWDJzq",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/JqUqByWDJzq/transcript-ab6704f7.json",
@@ -11318,11 +11318,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 20,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1195,
     "host": true
@@ -11341,12 +11336,17 @@
     "name": "Travis Kalanick",
     "dur": 1563,
     "host": false
+   },
+   {
+    "name": null,
+    "dur": 20,
+    "host": false
    }
   ],
   "guests": [
-   null,
    "Keith Rabois",
-   "Travis Kalanick"
+   "Travis Kalanick",
+   null
   ],
   "pai": "OQ10NripuP1",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/OQ10NripuP1/transcript-e9ef4b0a.json",
@@ -11468,14 +11468,14 @@
   ],
   "speakers": [
    {
+    "name": "David Sacks",
+    "dur": 1616,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 112,
     "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1243,
-    "host": true
    },
    {
     "name": null,
@@ -11483,8 +11483,18 @@
     "host": false
    },
    {
+    "name": "Jason Calacanis",
+    "dur": 1972,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1225,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1243,
     "host": true
    },
    {
@@ -11501,16 +11511,6 @@
     "name": null,
     "dur": 7,
     "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1616,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1972,
-    "host": true
    }
   ],
   "guests": [
@@ -11582,8 +11582,28 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1576,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1041,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 22,
+    "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1927,
+    "host": true
+   },
+   {
+    "name": "Thomas Laffont",
+    "dur": 1541,
     "host": false
    },
    {
@@ -11597,26 +11617,6 @@
     "host": false
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1576,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1041,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1927,
-    "host": true
-   },
-   {
-    "name": "Thomas Laffont",
-    "dur": 1541,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 486,
     "host": true
@@ -11624,9 +11624,9 @@
   ],
   "guests": [
    null,
+   "Thomas Laffont",
    null,
-   null,
-   "Thomas Laffont"
+   null
   ],
   "pai": "IQjl1jroxWc",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/IQjl1jroxWc/transcript-620c97ce.json",
@@ -11720,18 +11720,23 @@
   ],
   "speakers": [
    {
+    "name": "Chamath Palihapitiya",
+    "dur": 1094,
+    "host": true
+   },
+   {
     "name": "Tucker Carlson",
     "dur": 1594,
     "host": false
    },
    {
-    "name": "David Sacks",
-    "dur": 1268,
+    "name": "Jason Calacanis",
+    "dur": 1977,
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1977,
+    "name": "David Sacks",
+    "dur": 1268,
     "host": true
    },
    {
@@ -11743,11 +11748,6 @@
     "name": null,
     "dur": 36,
     "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1094,
-    "host": true
    }
   ],
   "guests": [
@@ -11801,14 +11801,14 @@
   ],
   "speakers": [
    {
-    "name": "Jared Isaacman",
-    "dur": 2572,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 994,
     "host": true
+   },
+   {
+    "name": "Jared Isaacman",
+    "dur": 2572,
+    "host": false
    }
   ],
   "guests": [
@@ -11860,19 +11860,14 @@
   ],
   "speakers": [
    {
-    "name": "David Friedberg",
-    "dur": 121,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 100,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 194,
     "host": true
+   },
+   {
+    "name": "Francis Suarez",
+    "dur": 858,
+    "host": false
    },
    {
     "name": null,
@@ -11880,20 +11875,25 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 81,
-    "host": false
+    "name": "Chamath Palihapitiya",
+    "dur": 100,
+    "host": true
    },
    {
-    "name": "Francis Suarez",
-    "dur": 858,
+    "name": "David Friedberg",
+    "dur": 121,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 81,
     "host": false
    }
   ],
   "guests": [
+   "Francis Suarez",
    null,
-   null,
-   "Francis Suarez"
+   null
   ],
   "pai": "rTB0m88N8kv",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/rTB0m88N8kv/transcript-8e8a56ab.json",
@@ -12004,16 +12004,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 2,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 4,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 257,
     "host": true
@@ -12032,12 +12022,22 @@
     "name": "David Friedberg",
     "dur": 148,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 2,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 4,
+    "host": false
    }
   ],
   "guests": [
+   "Nico Rosberg",
    null,
-   null,
-   "Nico Rosberg"
+   null
   ],
   "pai": "cXgX3Ua0kT8",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/cXgX3Ua0kT8/transcript-31c6547b.json",
@@ -12220,11 +12220,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 78,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 308,
     "host": true
@@ -12243,11 +12238,16 @@
     "name": "David Friedberg",
     "dur": 174,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 78,
+    "host": false
    }
   ],
   "guests": [
-   null,
-   "Antonio Gracias"
+   "Antonio Gracias",
+   null
   ],
   "pai": "U9oywJ3KFPQ",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/U9oywJ3KFPQ/transcript-b10e2f5d.json",
@@ -12299,9 +12299,14 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 84,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 140,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 374,
+    "host": true
    },
    {
     "name": "Sergey Brin",
@@ -12314,19 +12319,14 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 374,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 140,
-    "host": true
+    "name": null,
+    "dur": 84,
+    "host": false
    }
   ],
   "guests": [
-   null,
-   "Sergey Brin"
+   "Sergey Brin",
+   null
   ],
   "pai": "1aaVGSlhWfS",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/1aaVGSlhWfS/transcript-a9c1ebf8.json",
@@ -12378,6 +12378,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1243,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1672,
     "host": true
@@ -12390,11 +12395,6 @@
    {
     "name": "David Friedberg",
     "dur": 1405,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1243,
     "host": true
    }
   ],
@@ -12514,11 +12514,6 @@
   ],
   "speakers": [
    {
-    "name": "David Friedberg",
-    "dur": 738,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1551,
     "host": true
@@ -12531,6 +12526,11 @@
    {
     "name": "Chamath Palihapitiya",
     "dur": 1344,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 738,
     "host": true
    }
   ],
@@ -12720,6 +12720,11 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 8,
+    "host": false
+   },
+   {
     "name": "Ryan Petersen",
     "dur": 654,
     "host": false
@@ -12728,17 +12733,12 @@
     "name": "Aaron Levie",
     "dur": 1110,
     "host": false
-   },
-   {
-    "name": null,
-    "dur": 8,
-    "host": false
    }
   ],
   "guests": [
+   null,
    "Ryan Petersen",
-   "Aaron Levie",
-   null
+   "Aaron Levie"
   ],
   "pai": "66la739WGZo",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/66la739WGZo/transcript-097df41f.json",
@@ -12859,33 +12859,8 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 65,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 20,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1075,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 693,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1091,
     "host": true
    },
    {
@@ -12897,13 +12872,38 @@
     "name": "Tim Dillon",
     "dur": 1783,
     "host": false
+   },
+   {
+    "name": "David Sacks",
+    "dur": 693,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 65,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 20,
+    "host": false
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1091,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
    }
   ],
   "guests": [
+   "Tim Dillon",
    null,
    null,
-   null,
-   "Tim Dillon"
+   null
   ],
   "pai": "5m4xX0SQ9kB",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/5m4xX0SQ9kB/transcript-74dda05e.json",
@@ -12955,13 +12955,13 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 10,
+    "name": "Larry Summers",
+    "dur": 1634,
     "host": false
    },
    {
-    "name": "Larry Summers",
-    "dur": 1634,
+    "name": "Ezra Klein",
+    "dur": 1548,
     "host": false
    },
    {
@@ -12970,25 +12970,25 @@
     "host": true
    },
    {
+    "name": "Jason Calacanis",
+    "dur": 1076,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1237,
     "host": true
    },
    {
-    "name": "Ezra Klein",
-    "dur": 1548,
+    "name": null,
+    "dur": 10,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1076,
-    "host": true
    }
   ],
   "guests": [
-   null,
    "Larry Summers",
-   "Ezra Klein"
+   "Ezra Klein",
+   null
   ],
   "pai": "4sWJSwjev2w",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/4sWJSwjev2w/transcript-2d6ee67f.json",
@@ -13048,23 +13048,18 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 36,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 64,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 19,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 928,
+    "host": true
    },
    {
     "name": "Chamath Palihapitiya",
     "dur": 1327,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1410,
     "host": true
    },
    {
@@ -13078,22 +13073,27 @@
     "host": false
    },
    {
-    "name": "David Friedberg",
-    "dur": 928,
-    "host": true
+    "name": null,
+    "dur": 36,
+    "host": false
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1410,
-    "host": true
+    "name": null,
+    "dur": 64,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 19,
+    "host": false
    }
   ],
   "guests": [
-   null,
-   null,
-   null,
    "Ben Shapiro",
-   "Antonio Gracias"
+   "Antonio Gracias",
+   null,
+   null,
+   null
   ],
   "pai": "7WQxOsmyJ4h",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/7WQxOsmyJ4h/transcript-bcc34c86.json",
@@ -13263,16 +13263,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 47,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 15,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1122,
     "host": true
@@ -13288,15 +13278,25 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 47,
+    "host": false
+   },
+   {
     "name": "Gavin Baker",
     "dur": 1491,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 15,
     "host": false
    }
   ],
   "guests": [
    null,
-   null,
-   "Gavin Baker"
+   "Gavin Baker",
+   null
   ],
   "pai": "ktD1c8kiSlu",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/ktD1c8kiSlu/transcript-924adae0.json",
@@ -13349,18 +13349,13 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1411,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 273,
-    "host": true
-   },
-   {
     "name": "David Friedberg",
     "dur": 1325,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1411,
     "host": true
    },
    {
@@ -13369,9 +13364,9 @@
     "host": false
    },
    {
-    "name": "Scott Besson",
-    "dur": 45,
-    "host": false
+    "name": "David Sacks",
+    "dur": 273,
+    "host": true
    },
    {
     "name": "Howard Lutnick",
@@ -13382,13 +13377,18 @@
     "name": "Tim Walz",
     "dur": 16,
     "host": false
+   },
+   {
+    "name": "Scott Besson",
+    "dur": 45,
+    "host": false
    }
   ],
   "guests": [
    "Cyan Bannister",
-   "Scott Besson",
    "Howard Lutnick",
-   "Tim Walz"
+   "Tim Walz",
+   "Scott Besson"
   ],
   "pai": "0ERpwT0v0CJ",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/0ERpwT0v0CJ/transcript-ddb916a2.json",
@@ -13449,14 +13449,14 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 464,
-    "host": true
-   },
-   {
     "name": "Howard Lutnick",
     "dur": 5194,
     "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 464,
+    "host": true
    }
   ],
   "guests": [
@@ -13516,9 +13516,9 @@
   ],
   "speakers": [
    {
-    "name": "Scott Bessent",
-    "dur": 2970,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 761,
+    "host": true
    },
    {
     "name": "Chamath Palihapitiya",
@@ -13526,9 +13526,9 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 761,
-    "host": true
+    "name": "Scott Bessent",
+    "dur": 2970,
+    "host": false
    }
   ],
   "guests": [
@@ -13699,9 +13699,9 @@
   ],
   "speakers": [
    {
-    "name": "David Sacks",
-    "dur": 885,
-    "host": true
+    "name": "Joe Lonsdale",
+    "dur": 922,
+    "host": false
    },
    {
     "name": "Chamath Palihapitiya",
@@ -13724,9 +13724,9 @@
     "host": false
    },
    {
-    "name": "Joe Lonsdale",
-    "dur": 922,
-    "host": false
+    "name": "David Sacks",
+    "dur": 885,
+    "host": true
    },
    {
     "name": null,
@@ -13735,8 +13735,8 @@
    }
   ],
   "guests": [
-   null,
    "Joe Lonsdale",
+   null,
    null
   ],
   "pai": "oFOKphWgGWc",
@@ -13797,6 +13797,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1703,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1587,
     "host": true
@@ -13820,11 +13825,6 @@
     "name": null,
     "dur": 26,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1703,
-    "host": true
    }
   ],
   "guests": [
@@ -13890,16 +13890,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 99,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1384,
     "host": true
@@ -13923,13 +13913,23 @@
     "name": "John Collison",
     "dur": 996,
     "host": false
+   },
+   {
+    "name": null,
+    "dur": 99,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 6,
+    "host": false
    }
   ],
   "guests": [
-   null,
-   null,
    "Patrick Collison",
-   "John Collison"
+   "John Collison",
+   null,
+   null
   ],
   "pai": "aGDCsYz9CW7",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/aGDCsYz9CW7/transcript-a24bda83.json",
@@ -14005,14 +14005,14 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 786,
-    "host": true
-   },
-   {
     "name": null,
     "dur": 41,
     "host": false
+   },
+   {
+    "name": "David Sacks",
+    "dur": 786,
+    "host": true
    }
   ],
   "guests": [
@@ -14078,6 +14078,11 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 93,
+    "host": false
+   },
+   {
     "name": "David Friedberg",
     "dur": 970,
     "host": true
@@ -14093,19 +14098,14 @@
     "host": true
    },
    {
-    "name": null,
-    "dur": 93,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 634,
     "host": true
    }
   ],
   "guests": [
-   "Antonio Gracias",
-   null
+   null,
+   "Antonio Gracias"
   ],
   "pai": "ce10fEwXE01",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/ce10fEwXE01/transcript-8fa40758.json",
@@ -14169,8 +14169,28 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1147,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 980,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1386,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 34,
+    "host": false
+   },
+   {
+    "name": "Travis Kalanick",
+    "dur": 1957,
     "host": false
    },
    {
@@ -14184,26 +14204,6 @@
     "host": false
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1147,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1386,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 980,
-    "host": true
-   },
-   {
-    "name": "Travis Kalanick",
-    "dur": 1957,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 878,
     "host": true
@@ -14211,9 +14211,9 @@
   ],
   "guests": [
    null,
+   "Travis Kalanick",
    null,
-   null,
-   "Travis Kalanick"
+   null
   ],
   "pai": "XgiWwa6vLxd",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/XgiWwa6vLxd/transcript-23c1e5df.json",
@@ -14344,11 +14344,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 8,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 2196,
     "host": true
@@ -14372,11 +14367,16 @@
     "name": "David Sacks",
     "dur": 533,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 8,
+    "host": false
    }
   ],
   "guests": [
-   null,
-   "Thomas Laffont"
+   "Thomas Laffont",
+   null
   ],
   "pai": "PHA905Jh9Oa",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/PHA905Jh9Oa/transcript-c03e3395.json",
@@ -14412,8 +14412,23 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1180,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 869,
+    "host": true
+   },
+   {
+    "name": "Ro Khanna",
+    "dur": 1258,
+    "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 694,
     "host": true
    },
    {
@@ -14425,27 +14440,12 @@
     "name": "Eric Swalwell",
     "dur": 929,
     "host": false
-   },
-   {
-    "name": "Ro Khanna",
-    "dur": 1258,
-    "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1180,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 694,
-    "host": true
    }
   ],
   "guests": [
+   "Ro Khanna",
    "Tom Emmer",
-   "Eric Swalwell",
-   "Ro Khanna"
+   "Eric Swalwell"
   ],
   "pai": "Lg3XOB5OhxR",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/Lg3XOB5OhxR/transcript-f03164bf.json",
@@ -14501,6 +14501,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 313,
+    "host": true
+   },
+   {
     "name": "Ted Cruz",
     "dur": 1957,
     "host": false
@@ -14513,11 +14518,6 @@
    {
     "name": "David Friedberg",
     "dur": 329,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 313,
     "host": true
    }
   ],
@@ -14578,16 +14578,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 52,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 57,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1548,
     "host": true
@@ -14606,12 +14596,22 @@
     "name": "Mark Pincus",
     "dur": 1907,
     "host": false
+   },
+   {
+    "name": null,
+    "dur": 52,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 57,
+    "host": false
    }
   ],
   "guests": [
+   "Mark Pincus",
    null,
-   null,
-   "Mark Pincus"
+   null
   ],
   "pai": "Xotvzm4FZiF",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/Xotvzm4FZiF/transcript-9e8706ac.json",
@@ -14663,16 +14663,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 12,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 15,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 1383,
     "host": true
@@ -14688,15 +14678,25 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 12,
+    "host": false
+   },
+   {
     "name": "Cyan Banister",
     "dur": 1066,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 15,
     "host": false
    }
   ],
   "guests": [
    null,
-   null,
-   "Cyan Banister"
+   "Cyan Banister",
+   null
   ],
   "pai": "irmPRn6Kl1T",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/irmPRn6Kl1T/transcript-df61cd22.json",
@@ -14827,19 +14827,9 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 253,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 9,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 4,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 597,
+    "host": true
    },
    {
     "name": "Jason Calacanis",
@@ -14852,27 +14842,37 @@
     "host": true
    },
    {
+    "name": "Aaron Levie",
+    "dur": 409,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 253,
+    "host": false
+   },
+   {
     "name": "David Sacks",
     "dur": 477,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 597,
-    "host": true
+    "name": null,
+    "dur": 9,
+    "host": false
    },
    {
-    "name": "Aaron Levie",
-    "dur": 409,
+    "name": null,
+    "dur": 4,
     "host": false
    }
   ],
   "guests": [
    null,
+   "Aaron Levie",
    null,
    null,
-   null,
-   "Aaron Levie"
+   null
   ],
   "pai": "j94NkoAtU3z",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/j94NkoAtU3z/transcript-1ecd6905.json",
@@ -14924,11 +14924,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 21,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1621,
     "host": true
@@ -14947,11 +14942,16 @@
     "name": "Aaron Levie",
     "dur": 1403,
     "host": false
+   },
+   {
+    "name": null,
+    "dur": 21,
+    "host": false
    }
   ],
   "guests": [
-   null,
-   "Aaron Levie"
+   "Aaron Levie",
+   null
   ],
   "pai": "oLTysj4a7k5",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/oLTysj4a7k5/transcript-bed03d54.json",
@@ -15138,14 +15138,9 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 40,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 11,
-    "host": false
+    "name": "David Sacks",
+    "dur": 1144,
+    "host": true
    },
    {
     "name": "David Friedberg",
@@ -15158,11 +15153,6 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1144,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1029,
     "host": true
@@ -15170,6 +15160,16 @@
    {
     "name": null,
     "dur": 24,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 40,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 11,
     "host": false
    }
   ],
@@ -15224,11 +15224,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 17,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1600,
     "host": true
@@ -15247,6 +15242,11 @@
     "name": "David Friedberg",
     "dur": 1089,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 17,
+    "host": false
    }
   ],
   "guests": [
@@ -15310,11 +15310,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 13,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1572,
     "host": true
@@ -15333,6 +15328,11 @@
     "name": "Jason Calacanis",
     "dur": 1028,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 13,
+    "host": false
    }
   ],
   "guests": [
@@ -15459,6 +15459,26 @@
   ],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 1478,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1423,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1352,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1337,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 20,
     "host": false
@@ -15472,26 +15492,6 @@
     "name": null,
     "dur": 31,
     "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1352,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1478,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1337,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1423,
-    "host": true
    }
   ],
   "guests": [
@@ -15632,26 +15632,6 @@
   ],
   "speakers": [
    {
-    "name": "Brian Yutko",
-    "dur": 649,
-    "host": false
-   },
-   {
-    "name": "JoeBen Bevirt",
-    "dur": 635,
-    "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 162,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 275,
-    "host": true
-   },
-   {
     "name": "David Friedberg",
     "dur": 197,
     "host": true
@@ -15662,15 +15642,35 @@
     "host": false
    },
    {
+    "name": "Brian Yutko",
+    "dur": 649,
+    "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 275,
+    "host": true
+   },
+   {
+    "name": "JoeBen Bevirt",
+    "dur": 635,
+    "host": false
+   },
+   {
     "name": "Adam Goldstein",
     "dur": 460,
     "host": false
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 162,
+    "host": true
    }
   ],
   "guests": [
+   "Adam Goldstein",
    "Brian Yutko",
    "JoeBen Bevirt",
-   "Adam Goldstein",
    "Adam Goldstein"
   ],
   "pai": "ZtFJLqGYlOp",
@@ -15811,14 +15811,14 @@
     "host": true
    },
    {
-    "name": "Ingo Uytdehaage",
-    "dur": 905,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 386,
     "host": true
+   },
+   {
+    "name": "Ingo Uytdehaage",
+    "dur": 905,
+    "host": false
    },
    {
     "name": "David Friedberg",
@@ -15850,14 +15850,14 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "Dave Ricks",
-    "dur": 2456,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 1373,
     "host": true
+   },
+   {
+    "name": "Dave Ricks",
+    "dur": 2456,
+    "host": false
    }
   ],
   "guests": [
@@ -16007,11 +16007,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 14,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 127,
     "host": true
@@ -16025,11 +16020,16 @@
     "name": "Juan Carlos Izpisua Belmonte",
     "dur": 1792,
     "host": false
+   },
+   {
+    "name": null,
+    "dur": 14,
+    "host": false
    }
   ],
   "guests": [
-   null,
-   "Juan Carlos Izpisua Belmonte"
+   "Juan Carlos Izpisua Belmonte",
+   null
   ],
   "pai": "v6sdfzfEnVR",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/v6sdfzfEnVR/transcript-31db1840.json",
@@ -16053,12 +16053,12 @@
   "speakers": [
    {
     "name": null,
-    "dur": 26,
+    "dur": 8,
     "host": false
    },
    {
     "name": null,
-    "dur": 8,
+    "dur": 26,
     "host": false
    },
    {
@@ -16067,9 +16067,9 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 8,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 101,
+    "host": true
    },
    {
     "name": "Chamath Palihapitiya",
@@ -16077,13 +16077,13 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 94,
-    "host": true
+    "name": null,
+    "dur": 8,
+    "host": false
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 101,
+    "name": "David Friedberg",
+    "dur": 94,
     "host": true
    }
   ],
@@ -16143,11 +16143,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 11,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1463,
     "host": true
@@ -16166,6 +16161,11 @@
     "name": "David Friedberg",
     "dur": 1257,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 11,
+    "host": false
    }
   ],
   "guests": [
@@ -16192,18 +16192,8 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "Thomas Laffont",
-    "dur": 1670,
-    "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 366,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 167,
+    "name": "David Sacks",
+    "dur": 108,
     "host": true
    },
    {
@@ -16212,8 +16202,18 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 108,
+    "name": "Thomas Laffont",
+    "dur": 1670,
+    "host": false
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 167,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 366,
     "host": true
    }
   ],
@@ -16241,6 +16241,11 @@
   "chapters": [],
   "speakers": [
    {
+    "name": null,
+    "dur": 58,
+    "host": false
+   },
+   {
     "name": "Woody Hoburg",
     "dur": 1020,
     "host": false
@@ -16249,16 +16254,11 @@
     "name": "David Friedberg",
     "dur": 144,
     "host": true
-   },
-   {
-    "name": null,
-    "dur": 58,
-    "host": false
    }
   ],
   "guests": [
-   "Woody Hoburg",
-   null
+   null,
+   "Woody Hoburg"
   ],
   "pai": "LZaKKB8hXnj",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/LZaKKB8hXnj/transcript-79276864.json",
@@ -16291,6 +16291,11 @@
     "host": false
    },
    {
+    "name": null,
+    "dur": 33,
+    "host": false
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 119,
     "host": true
@@ -16299,11 +16304,6 @@
     "name": "David Sacks",
     "dur": 147,
     "host": true
-   },
-   {
-    "name": null,
-    "dur": 33,
-    "host": false
    },
    {
     "name": "David Friedberg",
@@ -16336,11 +16336,6 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "Nikesh Arora",
-    "dur": 1314,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 111,
     "host": true
@@ -16354,6 +16349,11 @@
     "name": "Chamath Palihapitiya",
     "dur": 273,
     "host": true
+   },
+   {
+    "name": "Nikesh Arora",
+    "dur": 1314,
+    "host": false
    }
   ],
   "guests": [
@@ -16397,23 +16397,23 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 42,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1757,
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1675,
+    "name": "Chamath Palihapitiya",
+    "dur": 1495,
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1495,
+    "name": null,
+    "dur": 42,
+    "host": false
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1675,
     "host": true
    }
   ],
@@ -16446,13 +16446,13 @@
     "host": false
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 119,
+    "name": "Jason Calacanis",
+    "dur": 260,
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 221,
+    "name": "Chamath Palihapitiya",
+    "dur": 119,
     "host": true
    },
    {
@@ -16461,8 +16461,8 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 260,
+    "name": "David Sacks",
+    "dur": 221,
     "host": true
    }
   ],
@@ -16490,13 +16490,8 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "Jason Calacanis",
-    "dur": 271,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 123,
+    "name": "David Sacks",
+    "dur": 77,
     "host": true
    },
    {
@@ -16505,13 +16500,18 @@
     "host": false
    },
    {
+    "name": "David Friedberg",
+    "dur": 123,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 202,
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 77,
+    "name": "Jason Calacanis",
+    "dur": 271,
     "host": true
    }
   ],
@@ -16716,13 +16716,13 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 31,
+    "name": "Peter Thiel",
+    "dur": 2157,
     "host": false
    },
    {
-    "name": "Peter Thiel",
-    "dur": 2157,
+    "name": null,
+    "dur": 31,
     "host": false
    },
    {
@@ -16731,13 +16731,13 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 50,
+    "name": "David Friedberg",
+    "dur": 172,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 172,
+    "name": "Chamath Palihapitiya",
+    "dur": 50,
     "host": true
    },
    {
@@ -16747,8 +16747,8 @@
    }
   ],
   "guests": [
-   null,
-   "Peter Thiel"
+   "Peter Thiel",
+   null
   ],
   "pai": "FrRvSuvthWI",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/FrRvSuvthWI/transcript-a82feb8e.json",
@@ -16772,12 +16772,17 @@
   "speakers": [
    {
     "name": null,
-    "dur": 16,
+    "dur": 4,
     "host": false
    },
    {
     "name": "Megyn Kelly",
     "dur": 1452,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 16,
     "host": false
    },
    {
@@ -16791,18 +16796,13 @@
     "host": true
    },
    {
-    "name": null,
-    "dur": 4,
-    "host": false
+    "name": "David Sacks",
+    "dur": 76,
+    "host": true
    },
    {
     "name": "David Friedberg",
     "dur": 72,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 76,
     "host": true
    }
   ],
@@ -16832,14 +16832,14 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 849,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 6,
+    "host": false
    },
    {
     "name": "Travis Kalanick",
@@ -16872,9 +16872,9 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "David Friedberg",
-    "dur": 318,
-    "host": true
+    "name": "Sergey Brin",
+    "dur": 853,
+    "host": false
    },
    {
     "name": null,
@@ -16882,14 +16882,14 @@
     "host": false
    },
    {
-    "name": "Sergey Brin",
-    "dur": 853,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 318,
+    "host": true
    }
   ],
   "guests": [
-   null,
-   "Sergey Brin"
+   "Sergey Brin",
+   null
   ],
   "pai": "tVMnFS5vTLo",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/tVMnFS5vTLo/transcript-9b634216.json",
@@ -16917,18 +16917,18 @@
     "host": false
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 621,
-    "host": true
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 174,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 146,
+    "name": "Elon Musk",
+    "dur": 2688,
+    "host": false
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 621,
     "host": true
    },
    {
@@ -16937,8 +16937,8 @@
     "host": false
    },
    {
-    "name": "David Sacks",
-    "dur": 68,
+    "name": "David Friedberg",
+    "dur": 146,
     "host": true
    },
    {
@@ -16947,16 +16947,16 @@
     "host": false
    },
    {
-    "name": "Elon Musk",
-    "dur": 2688,
-    "host": false
+    "name": "David Sacks",
+    "dur": 68,
+    "host": true
    }
   ],
   "guests": [
    null,
+   "Elon Musk",
    null,
-   null,
-   "Elon Musk"
+   null
   ],
   "pai": "KAFNdJFm2FT",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/KAFNdJFm2FT/transcript-57a81355.json",
@@ -16979,21 +16979,6 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 0,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 0,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 64,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 251,
     "host": true
@@ -17002,6 +16987,11 @@
     "name": "Jason Calacanis",
     "dur": 236,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 64,
+    "host": false
    },
    {
     "name": "Chamath Palihapitiya",
@@ -17017,13 +17007,23 @@
     "name": "J. D. Vance",
     "dur": 1691,
     "host": false
+   },
+   {
+    "name": null,
+    "dur": 0,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 0,
+    "host": false
    }
   ],
   "guests": [
    null,
+   "J. D. Vance",
    null,
-   null,
-   "J. D. Vance"
+   null
   ],
   "pai": "087jg4WIROH",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/087jg4WIROH/transcript-1ac940e7.json",
@@ -17080,16 +17080,6 @@
     "host": true
    },
    {
-    "name": null,
-    "dur": 117,
-    "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 857,
-    "host": true
-   },
-   {
     "name": "David Sacks",
     "dur": 1268,
     "host": true
@@ -17097,6 +17087,16 @@
    {
     "name": "Chamath Palihapitiya",
     "dur": 1214,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 117,
+    "host": false
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 857,
     "host": true
    }
   ],
@@ -17182,14 +17182,19 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 144,
+    "host": false
+   },
+   {
     "name": "Reid Hoffman",
     "dur": 2192,
     "host": false
    },
    {
-    "name": "Robert F. Kennedy Jr.",
-    "dur": 1783,
-    "host": false
+    "name": "Chamath Palihapitiya",
+    "dur": 382,
+    "host": true
    },
    {
     "name": "David Friedberg",
@@ -17202,26 +17207,21 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 382,
-    "host": true
-   },
-   {
     "name": null,
-    "dur": 144,
+    "dur": 33,
     "host": false
    },
    {
-    "name": null,
-    "dur": 33,
+    "name": "Robert F. Kennedy Jr.",
+    "dur": 1783,
     "host": false
    }
   ],
   "guests": [
-   "Reid Hoffman",
-   "Robert F. Kennedy Jr.",
    null,
-   null
+   "Reid Hoffman",
+   null,
+   "Robert F. Kennedy Jr."
   ],
   "pai": "TQddoQHLBha",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/TQddoQHLBha/transcript-78e32b16.json",
@@ -17269,16 +17269,6 @@
   ],
   "speakers": [
    {
-    "name": "David Friedberg",
-    "dur": 1206,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1329,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1447,
     "host": true
@@ -17286,6 +17276,16 @@
    {
     "name": "Chamath Palihapitiya",
     "dur": 1276,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1206,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1329,
     "host": true
    }
   ],
@@ -17340,26 +17340,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 52,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 22,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 15,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 2112,
     "host": true
@@ -17378,6 +17358,26 @@
     "name": "Chamath Palihapitiya",
     "dur": 1154,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 52,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 22,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 15,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
    }
   ],
   "guests": [
@@ -17432,11 +17432,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 114,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1745,
     "host": true
@@ -17445,6 +17440,11 @@
     "name": "Chamath Palihapitiya",
     "dur": 1421,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 114,
+    "host": false
    },
    {
     "name": "David Sacks",
@@ -17510,21 +17510,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 70,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 47,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 130,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1382,
     "host": true
@@ -17535,9 +17520,24 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 70,
+    "host": false
+   },
+   {
     "name": "David Friedberg",
     "dur": 1548,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 47,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 130,
+    "host": false
    }
   ],
   "guests": [
@@ -17603,9 +17603,9 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 141,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 1830,
+    "host": true
    },
    {
     "name": "Chamath Palihapitiya",
@@ -17613,13 +17613,13 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1281,
-    "host": true
+    "name": null,
+    "dur": 141,
+    "host": false
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1830,
+    "name": "David Sacks",
+    "dur": 1281,
     "host": true
    },
    {
@@ -17657,16 +17657,6 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 18,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 33,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 364,
     "host": true
@@ -17677,6 +17667,11 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 18,
+    "host": false
+   },
+   {
     "name": "David Friedberg",
     "dur": 324,
     "host": true
@@ -17685,6 +17680,11 @@
     "name": "David Sacks",
     "dur": 304,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 33,
+    "host": false
    }
   ],
   "guests": [
@@ -17755,13 +17755,13 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1870,
+    "name": "Chamath Palihapitiya",
+    "dur": 715,
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 715,
+    "name": "David Sacks",
+    "dur": 1870,
     "host": true
    },
    {
@@ -17822,6 +17822,11 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 32,
+    "host": false
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 1736,
     "host": true
@@ -17830,11 +17835,6 @@
     "name": "David Sacks",
     "dur": 1409,
     "host": true
-   },
-   {
-    "name": null,
-    "dur": 32,
-    "host": false
    },
    {
     "name": "Chamath Palihapitiya",
@@ -17912,6 +17912,11 @@
     "host": false
    },
    {
+    "name": "Jonathan Haidt",
+    "dur": 2701,
+    "host": false
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 985,
     "host": true
@@ -17920,11 +17925,6 @@
     "name": "David Friedberg",
     "dur": 666,
     "host": true
-   },
-   {
-    "name": "Jonathan Haidt",
-    "dur": 2701,
-    "host": false
    }
   ],
   "guests": [
@@ -17981,11 +17981,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 49,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1505,
     "host": true
@@ -17999,6 +17994,11 @@
     "name": "David Sacks",
     "dur": 1413,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 49,
+    "host": false
    },
    {
     "name": "David Friedberg",
@@ -18059,6 +18059,26 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1456,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1281,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1238,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 663,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 20,
     "host": false
@@ -18082,26 +18102,6 @@
     "name": null,
     "dur": 20,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1456,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1281,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1238,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 663,
-    "host": true
    }
   ],
   "guests": [
@@ -18181,11 +18181,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 11,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 727,
     "host": true
@@ -18201,6 +18196,11 @@
     "host": false
    },
    {
+    "name": null,
+    "dur": 11,
+    "host": false
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 526,
     "host": true
@@ -18212,8 +18212,8 @@
    }
   ],
   "guests": [
-   null,
-   "Donald Trump"
+   "Donald Trump",
+   null
   ],
   "pai": "UaSneXdjBNB",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/UaSneXdjBNB/transcript-2c8ff9c3.json",
@@ -18261,29 +18261,24 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 44,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 64,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 16,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1410,
     "host": true
    },
    {
+    "name": "Tim Naki",
+    "dur": 193,
+    "host": false
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1010,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 44,
+    "host": false
    },
    {
     "name": "David Friedberg",
@@ -18296,16 +18291,21 @@
     "host": true
    },
    {
-    "name": "Tim Naki",
-    "dur": 193,
+    "name": null,
+    "dur": 64,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 16,
     "host": false
    }
   ],
   "guests": [
+   "Tim Naki",
    null,
    null,
-   null,
-   "Tim Naki"
+   null
   ],
   "pai": "E7qzFpD99OE",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/E7qzFpD99OE/transcript-71aa6207.json",
@@ -18357,13 +18357,13 @@
   ],
   "speakers": [
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1303,
+    "name": "Jason Calacanis",
+    "dur": 1791,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 953,
+    "name": "Chamath Palihapitiya",
+    "dur": 1303,
     "host": true
    },
    {
@@ -18377,6 +18377,16 @@
     "host": false
    },
    {
+    "name": "David Sacks",
+    "dur": 727,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 953,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 109,
     "host": false
@@ -18385,16 +18395,6 @@
     "name": null,
     "dur": 55,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1791,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 727,
-    "host": true
    }
   ],
   "guests": [
@@ -18457,8 +18457,23 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 2493,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1740,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1344,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 628,
     "host": true
    },
    {
@@ -18470,21 +18485,6 @@
     "name": null,
     "dur": 12,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 2493,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1740,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 628,
-    "host": true
    }
   ],
   "guests": [
@@ -18537,6 +18537,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1517,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 854,
     "host": true
@@ -18560,11 +18565,6 @@
     "name": null,
     "dur": 19,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1517,
-    "host": true
    }
   ],
   "guests": [
@@ -18621,6 +18621,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1852,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 1771,
     "host": true
@@ -18664,11 +18669,6 @@
     "name": null,
     "dur": 29,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1852,
-    "host": true
    }
   ],
   "guests": [
@@ -18741,6 +18741,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1330,
+    "host": true
+   },
+   {
     "name": "Sam Altman",
     "dur": 2293,
     "host": false
@@ -18748,11 +18753,6 @@
    {
     "name": "David Sacks",
     "dur": 615,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1330,
     "host": true
    },
    {
@@ -18811,6 +18811,16 @@
   ],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 1050,
+    "host": true
+   },
+   {
+    "name": "Sheryl Sandberg",
+    "dur": 1510,
+    "host": false
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 1253,
     "host": true
@@ -18821,19 +18831,9 @@
     "host": true
    },
    {
-    "name": "Sheryl Sandberg",
-    "dur": 1510,
-    "host": false
-   },
-   {
     "name": null,
     "dur": 24,
     "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1050,
-    "host": true
    }
   ],
   "guests": [
@@ -18944,16 +18944,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 70,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 22,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 935,
     "host": true
@@ -18964,9 +18954,19 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 70,
+    "host": false
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 2216,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 22,
+    "host": false
    },
    {
     "name": "David Sacks",
@@ -19024,6 +19024,21 @@
   ],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 1773,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1639,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1619,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 16,
     "host": false
@@ -19037,21 +19052,6 @@
     "name": null,
     "dur": 24,
     "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1773,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1619,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1639,
-    "host": true
    }
   ],
   "guests": [
@@ -19079,6 +19079,11 @@
   "desc": null,
   "chapters": [],
   "speakers": [
+   {
+    "name": null,
+    "dur": 185,
+    "host": false
+   },
    {
     "name": null,
     "dur": 15,
@@ -19117,11 +19122,6 @@
    {
     "name": null,
     "dur": 20,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 185,
     "host": false
    },
    {
@@ -19194,14 +19194,24 @@
   ],
   "speakers": [
    {
-    "name": "David Friedberg",
-    "dur": 1215,
+    "name": "Jason Calacanis",
+    "dur": 1750,
     "host": true
    },
    {
     "name": null,
     "dur": 28,
     "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 824,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1215,
+    "host": true
    },
    {
     "name": "David Sacks",
@@ -19227,16 +19237,6 @@
     "name": null,
     "dur": 14,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1750,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 824,
-    "host": true
    }
   ],
   "guests": [
@@ -19296,11 +19296,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1140,
     "host": true
@@ -19314,6 +19309,11 @@
     "name": "Jason Calacanis",
     "dur": 1453,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
    },
    {
     "name": "David Sacks",
@@ -19378,8 +19378,23 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1662,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1179,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 811,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 945,
     "host": true
    },
    {
@@ -19391,21 +19406,6 @@
     "name": null,
     "dur": 12,
     "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 945,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1662,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1179,
-    "host": true
    }
   ],
   "guests": [
@@ -19472,14 +19472,19 @@
     "host": true
    },
    {
+    "name": "David Sacks",
+    "dur": 1221,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 1170,
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1221,
-    "host": true
+    "name": null,
+    "dur": 31,
+    "host": false
    },
    {
     "name": null,
@@ -19494,11 +19499,6 @@
    {
     "name": null,
     "dur": 29,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 31,
     "host": false
    },
    {
@@ -19568,26 +19568,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 27,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 28,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 114,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 26,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1689,
     "host": true
@@ -19598,6 +19578,16 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 27,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 28,
+    "host": false
+   },
+   {
     "name": "David Sacks",
     "dur": 1084,
     "host": true
@@ -19606,6 +19596,16 @@
     "name": "David Friedberg",
     "dur": 1164,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 114,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 26,
+    "host": false
    }
   ],
   "guests": [
@@ -19668,21 +19668,6 @@
   ],
   "speakers": [
    {
-    "name": "David Friedberg",
-    "dur": 1132,
-    "host": true
-   },
-   {
-    "name": null,
-    "dur": 57,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 32,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 1079,
     "host": true
@@ -19696,6 +19681,21 @@
     "name": "Chamath Palihapitiya",
     "dur": 1324,
     "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1132,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 57,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 32,
+    "host": false
    }
   ],
   "guests": [
@@ -19821,13 +19821,13 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1531,
+    "name": "Jason Calacanis",
+    "dur": 1581,
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1581,
+    "name": "Chamath Palihapitiya",
+    "dur": 1531,
     "host": true
    },
    {
@@ -19885,16 +19885,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 15,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1009,
     "host": true
@@ -19910,9 +19900,19 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 15,
+    "host": false
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1636,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
    }
   ],
   "guests": [
@@ -19961,19 +19961,29 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1289,
     "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1873,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 2233,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
    },
    {
     "name": null,
@@ -19991,19 +20001,9 @@
     "host": false
    },
    {
-    "name": "David Sacks",
-    "dur": 2233,
-    "host": true
-   },
-   {
     "name": null,
     "dur": 29,
     "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1873,
-    "host": true
    }
   ],
   "guests": [
@@ -20064,21 +20064,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 17,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 20,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 51,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1676,
     "host": true
@@ -20094,9 +20079,24 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 17,
+    "host": false
+   },
+   {
     "name": "David Sacks",
     "dur": 1372,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 20,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 51,
+    "host": false
    }
   ],
   "guests": [
@@ -20158,13 +20158,13 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 20,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1736,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1662,
     "host": true
    },
    {
@@ -20178,9 +20178,9 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1662,
-    "host": true
+    "name": null,
+    "dur": 20,
+    "host": false
    }
   ],
   "guests": [
@@ -20232,13 +20232,8 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 19,
-    "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1927,
+    "name": "Jason Calacanis",
+    "dur": 1521,
     "host": true
    },
    {
@@ -20247,14 +20242,19 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1521,
-    "host": true
-   },
-   {
     "name": "David Friedberg",
     "dur": 819,
     "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1927,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 19,
+    "host": false
    }
   ],
   "guests": [
@@ -20330,18 +20330,8 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 44,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1682,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1087,
     "host": true
    },
    {
@@ -20350,8 +20340,18 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 44,
+    "host": false
+   },
+   {
     "name": "David Sacks",
     "dur": 1251,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1087,
     "host": true
    }
   ],
@@ -20460,8 +20460,18 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1776,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1013,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1086,
     "host": true
    },
    {
@@ -20473,16 +20483,6 @@
     "name": null,
     "dur": 14,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1776,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1086,
-    "host": true
    }
   ],
   "guests": [
@@ -20616,21 +20616,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 38,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 59,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 15,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1970,
     "host": true
@@ -20646,9 +20631,24 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 38,
+    "host": false
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 849,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 59,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 15,
+    "host": false
    }
   ],
   "guests": [
@@ -20781,16 +20781,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 22,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 52,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1064,
     "host": true
@@ -20814,12 +20804,22 @@
     "name": "David Friedberg",
     "dur": 520,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 22,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 52,
+    "host": false
    }
   ],
   "guests": [
+   "Tucker Carlson",
    null,
-   null,
-   "Tucker Carlson"
+   null
   ],
   "pai": "WOdeAvJPRt0",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/WOdeAvJPRt0/transcript-1.json",
@@ -20875,16 +20875,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 9,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 1017,
     "host": true
@@ -20895,13 +20885,18 @@
     "host": false
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 642,
+    "name": "Chamath Palihapitiya",
+    "dur": 612,
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 612,
+    "name": null,
+    "dur": 43,
+    "host": false
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 642,
     "host": true
    },
    {
@@ -20911,14 +20906,19 @@
    },
    {
     "name": null,
-    "dur": 43,
+    "dur": 9,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 6,
     "host": false
    }
   ],
   "guests": [
-   null,
-   null,
    "Dean Phillips",
+   null,
+   null,
    null
   ],
   "pai": "1S1q1P3G40o",
@@ -21052,16 +21052,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 40,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 10,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 1900,
     "host": true
@@ -21075,6 +21065,16 @@
     "name": "David Sacks",
     "dur": 1860,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 40,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 10,
+    "host": false
    }
   ],
   "guests": [
@@ -21144,8 +21144,8 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 2089,
+    "name": "Jason Calacanis",
+    "dur": 1666,
     "host": true
    },
    {
@@ -21154,8 +21154,8 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1666,
+    "name": "David Sacks",
+    "dur": 2089,
     "host": true
    }
   ],
@@ -21206,16 +21206,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 20,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 26,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 1403,
     "host": true
@@ -21234,6 +21224,16 @@
     "name": "Jason Calacanis",
     "dur": 1264,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 20,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 26,
+    "host": false
    }
   ],
   "guests": [
@@ -21282,6 +21282,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1063,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1602,
     "host": true
@@ -21289,11 +21294,6 @@
    {
     "name": "Chamath Palihapitiya",
     "dur": 1218,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1063,
     "host": true
    }
   ],
@@ -21344,16 +21344,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 11,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 16,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 800,
     "host": true
@@ -21372,6 +21362,16 @@
     "name": "David Friedberg",
     "dur": 926,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 11,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 16,
+    "host": false
    }
   ],
   "guests": [
@@ -21424,6 +21424,11 @@
   ],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 862,
+    "host": true
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 1251,
     "host": true
@@ -21441,11 +21446,6 @@
    {
     "name": "Chamath Palihapitiya",
     "dur": 812,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 862,
     "host": true
    }
   ],
@@ -21510,18 +21510,13 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 15,
-    "host": false
+    "name": "Chamath Palihapitiya",
+    "dur": 1807,
+    "host": true
    },
    {
     "name": "Jason Calacanis",
     "dur": 1852,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1807,
     "host": true
    },
    {
@@ -21533,6 +21528,11 @@
     "name": "David Friedberg",
     "dur": 1061,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 15,
+    "host": false
    }
   ],
   "guests": [
@@ -21686,11 +21686,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 13,
-    "host": false
-   },
-   {
     "name": "David Friedberg",
     "dur": 287,
     "host": true
@@ -21709,6 +21704,11 @@
     "name": "David Sacks",
     "dur": 1415,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 13,
+    "host": false
    }
   ],
   "guests": [
@@ -21768,8 +21768,13 @@
   ],
   "speakers": [
    {
-    "name": "David Sacks",
-    "dur": 1632,
+    "name": "Jason Calacanis",
+    "dur": 1718,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1225,
     "host": true
    },
    {
@@ -21783,19 +21788,14 @@
     "host": false
    },
    {
+    "name": "David Sacks",
+    "dur": 1632,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 14,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1718,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1225,
-    "host": true
    }
   ],
   "guests": [
@@ -21852,6 +21852,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1729,
+    "host": true
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1193,
     "host": true
@@ -21867,19 +21872,14 @@
     "host": false
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1729,
+    "name": "David Sacks",
+    "dur": 1390,
     "host": true
    },
    {
     "name": null,
     "dur": 52,
     "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1390,
-    "host": true
    }
   ],
   "guests": [
@@ -21940,6 +21940,11 @@
   ],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 779,
+    "host": true
+   },
+   {
     "name": "Brad Gerstner",
     "dur": 945,
     "host": false
@@ -21950,14 +21955,14 @@
     "host": true
    },
    {
-    "name": "Bill Gurley",
-    "dur": 1010,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 992,
     "host": true
+   },
+   {
+    "name": "Bill Gurley",
+    "dur": 1010,
+    "host": false
    },
    {
     "name": null,
@@ -21978,11 +21983,6 @@
     "name": null,
     "dur": 8,
     "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 779,
-    "host": true
    }
   ],
   "guests": [
@@ -22045,11 +22045,6 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1920,
-    "host": true
-   },
-   {
     "name": "David Sacks",
     "dur": 1320,
     "host": true
@@ -22058,6 +22053,11 @@
     "name": null,
     "dur": 17,
     "host": false
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1920,
+    "host": true
    },
    {
     "name": null,
@@ -22115,8 +22115,8 @@
   ],
   "speakers": [
    {
-    "name": "David Sacks",
-    "dur": 649,
+    "name": "Jason Calacanis",
+    "dur": 1366,
     "host": true
    },
    {
@@ -22125,9 +22125,14 @@
     "host": true
    },
    {
-    "name": "Natalie",
-    "dur": 96,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 1171,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 649,
+    "host": true
    },
    {
     "name": null,
@@ -22135,19 +22140,14 @@
     "host": false
    },
    {
-    "name": "David Friedberg",
-    "dur": 1171,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1366,
-    "host": true
+    "name": "Natalie",
+    "dur": 96,
+    "host": false
    }
   ],
   "guests": [
-   "Natalie",
-   null
+   null,
+   "Natalie"
   ],
   "pai": "QKGPV0O550a",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/QKGPV0O550a/transcript-1.json",
@@ -22215,11 +22215,6 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 24,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 458,
     "host": true
@@ -22228,6 +22223,11 @@
     "name": "Jason Calacanis",
     "dur": 914,
     "host": true
+   },
+   {
+    "name": "Vivek Ramaswamy",
+    "dur": 4120,
+    "host": false
    },
    {
     "name": "David Sacks",
@@ -22240,14 +22240,14 @@
     "host": true
    },
    {
-    "name": "Vivek Ramaswamy",
-    "dur": 4120,
+    "name": null,
+    "dur": 24,
     "host": false
    }
   ],
   "guests": [
-   null,
-   "Vivek Ramaswamy"
+   "Vivek Ramaswamy",
+   null
   ],
   "pai": "U3UnBi7qscB",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/U3UnBi7qscB/transcript-1.json",
@@ -22308,8 +22308,8 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 794,
+    "name": "David Friedberg",
+    "dur": 1030,
     "host": true
    },
    {
@@ -22318,8 +22318,8 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1030,
+    "name": "Chamath Palihapitiya",
+    "dur": 794,
     "host": true
    }
   ],
@@ -22379,29 +22379,29 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1251,
+    "name": "Chamath Palihapitiya",
+    "dur": 1242,
     "host": true
    },
    {
-    "name": "Brad Gersner",
-    "dur": 1839,
-    "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1242,
+    "name": "David Sacks",
+    "dur": 1251,
     "host": true
    },
    {
     "name": null,
     "dur": 18,
     "host": false
+   },
+   {
+    "name": "Brad Gersner",
+    "dur": 1839,
+    "host": false
    }
   ],
   "guests": [
-   "Brad Gersner",
-   null
+   null,
+   "Brad Gersner"
   ],
   "pai": "Zs7CP1jaznf",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/Zs7CP1jaznf/transcript-1.json",
@@ -22449,19 +22449,9 @@
   ],
   "speakers": [
    {
-    "name": "David Sacks",
-    "dur": 1328,
+    "name": "David Friedberg",
+    "dur": 1724,
     "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1218,
-    "host": true
-   },
-   {
-    "name": null,
-    "dur": 22,
-    "host": false
    },
    {
     "name": "Jason Calacanis",
@@ -22470,13 +22460,23 @@
    },
    {
     "name": null,
-    "dur": 9,
+    "dur": 22,
     "host": false
    },
    {
-    "name": "David Friedberg",
-    "dur": 1724,
+    "name": "Chamath Palihapitiya",
+    "dur": 1218,
     "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1328,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 9,
+    "host": false
    }
   ],
   "guests": [
@@ -22548,14 +22548,14 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 920,
-    "host": true
-   },
-   {
     "name": null,
     "dur": 129,
     "host": false
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 920,
+    "host": true
    },
    {
     "name": null,
@@ -22621,23 +22621,8 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 41,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 12,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1906,
-    "host": true
-   },
-   {
-    "name": "Brad Gerstner",
-    "dur": 1950,
     "host": true
    },
    {
@@ -22646,9 +22631,24 @@
     "host": true
    },
    {
+    "name": "Brad Gerstner",
+    "dur": 1950,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 1515,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 41,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 12,
+    "host": false
    }
   ],
   "guests": [
@@ -24188,18 +24188,18 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 12,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 24,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 823,
+    "host": true
    },
    {
     "name": "Chamath Palihapitiya",
     "dur": 1498,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1169,
     "host": true
    },
    {
@@ -24208,14 +24208,14 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 823,
-    "host": true
+    "name": null,
+    "dur": 12,
+    "host": false
    },
    {
-    "name": "David Sacks",
-    "dur": 1169,
-    "host": true
+    "name": null,
+    "dur": 24,
+    "host": false
    }
   ],
   "guests": [
@@ -24268,18 +24268,8 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 36,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1610,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1812,
     "host": true
    },
    {
@@ -24291,6 +24281,16 @@
     "name": "Jason Calacanis",
     "dur": 822,
     "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1812,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 36,
+    "host": false
    }
   ],
   "guests": [
@@ -24342,9 +24342,9 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 30,
-    "host": false
+    "name": "Chamath Palihapitiya",
+    "dur": 1705,
+    "host": true
    },
    {
     "name": "Jason Calacanis",
@@ -24362,9 +24362,9 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1705,
-    "host": true
+    "name": null,
+    "dur": 30,
+    "host": false
    }
   ],
   "guests": [
@@ -24416,14 +24416,9 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 27,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 8,
-    "host": false
+    "name": "Chamath Palihapitiya",
+    "dur": 1387,
+    "host": true
    },
    {
     "name": "David Sacks",
@@ -24441,9 +24436,14 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1387,
-    "host": true
+    "name": null,
+    "dur": 27,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 8,
+    "host": false
    }
   ],
   "guests": [
@@ -24520,16 +24520,6 @@
   ],
   "speakers": [
    {
-    "name": "David Sacks",
-    "dur": 1099,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1350,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1611,
     "host": true
@@ -24537,6 +24527,16 @@
    {
     "name": "Chamath Palihapitiya",
     "dur": 1667,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1099,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1350,
     "host": true
    }
   ],
@@ -24652,9 +24652,14 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 342,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 1415,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 2122,
+    "host": true
    },
    {
     "name": "David Sacks",
@@ -24667,25 +24672,20 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1415,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 2122,
-    "host": true
-   },
-   {
     "name": "Elon Musk",
     "dur": 984,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 342,
     "host": false
    }
   ],
   "guests": [
    null,
-   null,
-   "Elon Musk"
+   "Elon Musk",
+   null
   ],
   "pai": "kno9urbOhdf",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/kno9urbOhdf/transcript-1.json",
@@ -24733,13 +24733,18 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 7,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 1364,
+    "host": true
    },
    {
     "name": "David Sacks",
     "dur": 1073,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1439,
     "host": true
    },
    {
@@ -24748,14 +24753,9 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1364,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1439,
-    "host": true
+    "name": null,
+    "dur": 7,
+    "host": false
    }
   ],
   "guests": [
@@ -24803,18 +24803,13 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 9,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 5,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 1390,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1417,
     "host": true
    },
    {
@@ -24823,9 +24818,19 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 9,
+    "host": false
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 860,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 5,
+    "host": false
    },
    {
     "name": null,
@@ -24846,11 +24851,6 @@
     "name": null,
     "dur": 40,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1417,
-    "host": true
    }
   ],
   "guests": [
@@ -24907,9 +24907,9 @@
   ],
   "speakers": [
    {
-    "name": null,
-    "dur": 26,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 1142,
+    "host": true
    },
    {
     "name": "David Sacks",
@@ -24917,8 +24917,8 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1142,
+    "name": "Jason Calacanis",
+    "dur": 1489,
     "host": true
    },
    {
@@ -24927,9 +24927,9 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1489,
-    "host": true
+    "name": null,
+    "dur": 26,
+    "host": false
    }
   ],
   "guests": [
@@ -24956,9 +24956,14 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 56,
-    "host": false
+    "name": "Chamath Palihapitiya",
+    "dur": 2081,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1129,
+    "host": true
    },
    {
     "name": null,
@@ -24976,14 +24981,9 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 2081,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1129,
-    "host": true
+    "name": null,
+    "dur": 56,
+    "host": false
    }
   ],
   "guests": [
@@ -25032,8 +25032,28 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1006,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 839,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1517,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 705,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 849,
     "host": true
    },
    {
@@ -25050,26 +25070,6 @@
     "name": null,
     "dur": 9,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1006,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1517,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 839,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 849,
-    "host": true
    }
   ],
   "guests": [
@@ -25132,8 +25132,8 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1218,
+    "name": "Jason Calacanis",
+    "dur": 890,
     "host": true
    },
    {
@@ -25142,8 +25142,8 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 890,
+    "name": "David Friedberg",
+    "dur": 1218,
     "host": true
    }
   ],
@@ -25278,6 +25278,31 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 48,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1066,
+    "host": true
+   },
+   {
+    "name": "Brad Gershner",
+    "dur": 1398,
+    "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 2040,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1218,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 33,
     "host": false
@@ -25291,38 +25316,13 @@
     "name": null,
     "dur": 85,
     "host": false
-   },
-   {
-    "name": "Brad Gershner",
-    "dur": 1398,
-    "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1218,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 2040,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 48,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1066,
-    "host": true
    }
   ],
   "guests": [
+   "Brad Gershner",
    null,
    null,
-   null,
-   "Brad Gershner"
+   null
   ],
   "pai": "5eCjtWvXU7U",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/5eCjtWvXU7U/transcript-1.json",
@@ -25366,6 +25366,26 @@
   ],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 1112,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1280,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1602,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1239,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 10,
     "host": false
@@ -25379,26 +25399,6 @@
     "name": null,
     "dur": 5,
     "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1112,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1239,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1602,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1280,
-    "host": true
    }
   ],
   "guests": [
@@ -25427,6 +25427,26 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "David Sacks",
+    "dur": 960,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1215,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1722,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1083,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 11,
     "host": false
@@ -25445,26 +25465,6 @@
     "name": null,
     "dur": 7,
     "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 960,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1083,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1722,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1215,
-    "host": true
    }
   ],
   "guests": [
@@ -25561,9 +25561,29 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 720,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 837,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 2037,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 11,
     "host": false
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1269,
+    "host": true
    },
    {
     "name": null,
@@ -25579,26 +25599,6 @@
     "name": null,
     "dur": 5,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 837,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1269,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 720,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 2037,
-    "host": true
    }
   ],
   "guests": [
@@ -25628,14 +25628,9 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 88,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 939,
+    "host": true
    },
    {
     "name": "David Sacks",
@@ -25643,9 +25638,9 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 939,
-    "host": true
+    "name": null,
+    "dur": 6,
+    "host": false
    },
    {
     "name": "Chamath Palihapitiya",
@@ -25656,6 +25651,11 @@
     "name": "David Friedberg",
     "dur": 1377,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 88,
+    "host": false
    }
   ],
   "guests": [
@@ -25688,18 +25688,8 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 47,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1261,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 972,
     "host": true
    },
    {
@@ -25708,9 +25698,19 @@
     "host": true
    },
    {
+    "name": "Chamath Palihapitiya",
+    "dur": 972,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 869,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 47,
+    "host": false
    }
   ],
   "guests": [
@@ -25763,6 +25763,11 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1062,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1668,
     "host": true
@@ -25775,11 +25780,6 @@
    {
     "name": "David Friedberg",
     "dur": 847,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1062,
     "host": true
    }
   ],
@@ -25805,6 +25805,21 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "David Sacks",
+    "dur": 1136,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1049,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1403,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 13,
     "host": false
@@ -25815,23 +25830,8 @@
     "host": false
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1049,
-    "host": true
-   },
-   {
     "name": "David Friedberg",
     "dur": 1298,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1403,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1136,
     "host": true
    }
   ],
@@ -25860,9 +25860,29 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 1783,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 10,
     "host": false
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1122,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1202,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1602,
+    "host": true
    },
    {
     "name": null,
@@ -25878,26 +25898,6 @@
     "name": null,
     "dur": 64,
     "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1783,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1602,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1202,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1122,
-    "host": true
    }
   ],
   "guests": [
@@ -25927,21 +25927,6 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 72,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 65,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 988,
     "host": true
@@ -25952,14 +25937,29 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1279,
-    "host": true
+    "name": null,
+    "dur": 72,
+    "host": false
    },
    {
     "name": "David Friedberg",
     "dur": 828,
     "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1279,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 65,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
    }
   ],
   "guests": [
@@ -25993,6 +25993,11 @@
     "host": false
    },
    {
+    "name": "Chamath Palihapitiya",
+    "dur": 712,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1070,
     "host": true
@@ -26005,11 +26010,6 @@
    {
     "name": "David Friedberg",
     "dur": 439,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 712,
     "host": true
    }
   ],
@@ -26037,18 +26037,13 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 20,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 12,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1087,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1251,
     "host": true
    },
    {
@@ -26062,9 +26057,14 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1251,
-    "host": true
+    "name": null,
+    "dur": 20,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 12,
+    "host": false
    }
   ],
   "guests": [
@@ -26092,9 +26092,9 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 33,
-    "host": false
+    "name": "Chamath Palihapitiya",
+    "dur": 1562,
+    "host": true
    },
    {
     "name": "Jason Calacanis",
@@ -26102,13 +26102,13 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1536,
-    "host": true
+    "name": null,
+    "dur": 33,
+    "host": false
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1562,
+    "name": "David Sacks",
+    "dur": 1536,
     "host": true
    },
    {
@@ -26146,6 +26146,11 @@
     "host": true
    },
    {
+    "name": "David Friedberg",
+    "dur": 1305,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 531,
     "host": true
@@ -26164,11 +26169,6 @@
     "name": null,
     "dur": 22,
     "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1305,
-    "host": true
    }
   ],
   "guests": [
@@ -26196,23 +26196,23 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "Jason Calacanis",
-    "dur": 1322,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1011,
-    "host": true
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1652,
     "host": true
    },
    {
+    "name": "Jason Calacanis",
+    "dur": 1322,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 923,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1011,
     "host": true
    }
   ],
@@ -26280,13 +26280,13 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 33,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1636,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1398,
     "host": true
    },
    {
@@ -26300,9 +26300,9 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1398,
-    "host": true
+    "name": null,
+    "dur": 33,
+    "host": false
    }
   ],
   "guests": [
@@ -26539,6 +26539,11 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1820,
+    "host": true
+   },
+   {
     "name": "Brad Gerstner",
     "dur": 1222,
     "host": false
@@ -26546,11 +26551,6 @@
    {
     "name": "David Sacks",
     "dur": 1455,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1820,
     "host": true
    },
    {
@@ -26626,12 +26626,32 @@
   "speakers": [
    {
     "name": null,
+    "dur": 98,
+    "host": false
+   },
+   {
+    "name": "Claire Cormier",
+    "dur": 1673,
+    "host": false
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 292,
+    "host": true
+   },
+   {
+    "name": null,
     "dur": 9,
     "host": false
    },
    {
     "name": null,
     "dur": 17,
+    "host": false
+   },
+   {
+    "name": "Ryan Petersen",
+    "dur": 978,
     "host": false
    },
    {
@@ -26645,9 +26665,9 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 7,
-    "host": false
+    "name": "Chamath Palihapitiya",
+    "dur": 305,
+    "host": true
    },
    {
     "name": "David Friedberg",
@@ -26656,39 +26676,19 @@
    },
    {
     "name": null,
-    "dur": 98,
+    "dur": 7,
     "host": false
-   },
-   {
-    "name": "Claire Cormier",
-    "dur": 1673,
-    "host": false
-   },
-   {
-    "name": "Ryan Petersen",
-    "dur": 978,
-    "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 292,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 305,
-    "host": true
    }
   ],
   "guests": [
    null,
-   null,
-   null,
-   null,
-   null,
-   null,
    "Claire Cormier",
-   "Ryan Petersen"
+   null,
+   null,
+   "Ryan Petersen",
+   null,
+   null,
+   null
   ],
   "pai": "cDRIHSmUtxy",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/cDRIHSmUtxy/transcript-1.json",
@@ -26716,6 +26716,11 @@
     "host": false
    },
    {
+    "name": "Jason Calacanis",
+    "dur": 361,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 7,
     "host": false
@@ -26726,24 +26731,14 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 2,
-    "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 361,
+    "name": "Chamath Palihapitiya",
+    "dur": 472,
     "host": true
    },
    {
     "name": "Bill Gurley",
     "dur": 824,
     "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 472,
-    "host": true
    },
    {
     "name": "Brad Gerstner",
@@ -26754,15 +26749,20 @@
     "name": "David Sacks",
     "dur": 132,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 2,
+    "host": false
    }
   ],
   "guests": [
    null,
    null,
    null,
-   null,
    "Bill Gurley",
-   "Brad Gerstner"
+   "Brad Gerstner",
+   null
   ],
   "pai": "22Yqv3Qp9bv",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/22Yqv3Qp9bv/transcript-1.json",
@@ -26790,14 +26790,29 @@
     "host": false
    },
    {
+    "name": "Jason Calacanis",
+    "dur": 839,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 17,
+    "host": false
+   },
+   {
+    "name": "Elon Musk",
+    "dur": 3734,
     "host": false
    },
    {
     "name": null,
     "dur": 136,
     "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 88,
+    "host": true
    },
    {
     "name": null,
@@ -26813,31 +26828,16 @@
     "name": null,
     "dur": 12,
     "host": false
-   },
-   {
-    "name": "Elon Musk",
-    "dur": 3734,
-    "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 88,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 839,
-    "host": true
    }
   ],
   "guests": [
    null,
    null,
+   "Elon Musk",
    null,
    null,
    null,
-   null,
-   "Elon Musk"
+   null
   ],
   "pai": "wHpNW0FPvor",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/wHpNW0FPvor/transcript-1.json",
@@ -26860,11 +26860,6 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "David Friedberg",
-    "dur": 1280,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1171,
     "host": true
@@ -26877,6 +26872,11 @@
    {
     "name": "David Sacks",
     "dur": 1471,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1280,
     "host": true
    }
   ],
@@ -26902,6 +26902,16 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 635,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 966,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 108,
     "host": false
@@ -26920,16 +26930,6 @@
     "name": "Amy Howe",
     "dur": 1132,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 635,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 966,
-    "host": true
    }
   ],
   "guests": [
@@ -26958,14 +26958,9 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 39,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 7,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 1309,
+    "host": true
    },
    {
     "name": "Jason Calacanis",
@@ -26978,14 +26973,19 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1309,
-    "host": true
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 2343,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 39,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
    }
   ],
   "guests": [
@@ -27013,13 +27013,13 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 12,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 895,
+    "host": true
    },
    {
     "name": null,
-    "dur": 9,
+    "dur": 12,
     "host": false
    },
    {
@@ -27043,15 +27043,15 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 895,
-    "host": true
+    "name": null,
+    "dur": 9,
+    "host": false
    }
   ],
   "guests": [
    null,
-   null,
-   "Brian Armstrong"
+   "Brian Armstrong",
+   null
   ],
   "pai": "FuMPrCCQFKd",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/FuMPrCCQFKd/transcript-1.json",
@@ -27074,9 +27074,29 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "David Sacks",
+    "dur": 947,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 604,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 16,
     "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1164,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 647,
+    "host": true
    },
    {
     "name": null,
@@ -27087,26 +27107,6 @@
     "name": null,
     "dur": 26,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 604,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 947,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 647,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1164,
-    "host": true
    }
   ],
   "guests": [
@@ -27156,8 +27156,8 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "David Friedberg",
-    "dur": 285,
+    "name": "Jason Calacanis",
+    "dur": 816,
     "host": true
    },
    {
@@ -27166,13 +27166,13 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 816,
+    "name": "Chamath Palihapitiya",
+    "dur": 528,
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 528,
+    "name": "David Friedberg",
+    "dur": 285,
     "host": true
    }
   ],
@@ -27203,14 +27203,9 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 18,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 8,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 1256,
+    "host": true
    },
    {
     "name": "David Friedberg",
@@ -27223,14 +27218,19 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 18,
+    "host": false
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1053,
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1256,
-    "host": true
+    "name": null,
+    "dur": 8,
+    "host": false
    }
   ],
   "guests": [
@@ -27259,23 +27259,8 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 43,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 18,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 2162,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1164,
     "host": true
    },
    {
@@ -27284,9 +27269,24 @@
     "host": true
    },
    {
+    "name": "David Friedberg",
+    "dur": 1164,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1153,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 43,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 18,
+    "host": false
    }
   ],
   "guests": [
@@ -27411,6 +27411,11 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "David Friedberg",
+    "dur": 1278,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1718,
     "host": true
@@ -27423,11 +27428,6 @@
    {
     "name": "Chamath Palihapitiya",
     "dur": 1517,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1278,
     "host": true
    }
   ],
@@ -27453,8 +27453,8 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "David Sacks",
-    "dur": 1383,
+    "name": "Jason Calacanis",
+    "dur": 1087,
     "host": true
    },
    {
@@ -27463,13 +27463,13 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 800,
+    "name": "David Sacks",
+    "dur": 1383,
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1087,
+    "name": "Chamath Palihapitiya",
+    "dur": 800,
     "host": true
    }
   ],
@@ -27495,9 +27495,9 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 19,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 1260,
+    "host": true
    },
    {
     "name": "Jason Calacanis",
@@ -27505,18 +27505,18 @@
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1404,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1260,
-    "host": true
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1359,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 19,
+    "host": false
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1404,
     "host": true
    }
   ],
@@ -27544,6 +27544,21 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1168,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1669,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 924,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 9,
     "host": false
@@ -27554,29 +27569,14 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 5,
-    "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1168,
-    "host": true
-   },
-   {
     "name": "David Sacks",
     "dur": 1202,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 924,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1669,
-    "host": true
+    "name": null,
+    "dur": 5,
+    "host": false
    }
   ],
   "guests": [
@@ -27610,6 +27610,11 @@
     "host": true
    },
    {
+    "name": "Chamath Palihapitiya",
+    "dur": 1370,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1137,
     "host": true
@@ -27617,11 +27622,6 @@
    {
     "name": "David Friedberg",
     "dur": 1481,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1370,
     "host": true
    },
    {
@@ -27657,6 +27657,21 @@
     "host": false
    },
    {
+    "name": "David Friedberg",
+    "dur": 1033,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 854,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1238,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 27,
     "host": false
@@ -27665,6 +27680,11 @@
     "name": null,
     "dur": 6,
     "host": false
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1112,
+    "host": true
    },
    {
     "name": null,
@@ -27680,26 +27700,6 @@
     "name": null,
     "dur": 6,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 854,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1238,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1033,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1112,
-    "host": true
    }
   ],
   "guests": [
@@ -27731,14 +27731,9 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 11,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 100,
-    "host": false
+    "name": "David Friedberg",
+    "dur": 1179,
+    "host": true
    },
    {
     "name": "David Sacks",
@@ -27746,19 +27741,24 @@
     "host": true
    },
    {
+    "name": "Jason Calacanis",
+    "dur": 1377,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 11,
+    "host": false
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 1241,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1179,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1377,
-    "host": true
+    "name": null,
+    "dur": 100,
+    "host": false
    }
   ],
   "guests": [
@@ -27791,6 +27791,11 @@
     "host": false
    },
    {
+    "name": "Jason Calacanis",
+    "dur": 1652,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 1053,
     "host": true
@@ -27798,11 +27803,6 @@
    {
     "name": "David Sacks",
     "dur": 937,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1652,
     "host": true
    },
    {
@@ -27845,13 +27845,8 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 30,
-    "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 938,
+    "name": "Chamath Palihapitiya",
+    "dur": 1072,
     "host": true
    },
    {
@@ -27860,14 +27855,19 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1072,
+    "name": "David Friedberg",
+    "dur": 938,
     "host": true
    },
    {
     "name": "David Sacks",
     "dur": 1010,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 30,
+    "host": false
    }
   ],
   "guests": [
@@ -27933,6 +27933,26 @@
   ],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 1326,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 849,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1373,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1165,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 92,
     "host": false
@@ -27946,26 +27966,6 @@
     "name": null,
     "dur": 6,
     "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 849,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1373,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1326,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1165,
-    "host": true
    }
   ],
   "guests": [
@@ -28084,26 +28084,6 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 32,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 17,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 15,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 9,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1861,
     "host": true
@@ -28122,6 +28102,26 @@
     "name": "David Friedberg",
     "dur": 1699,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 32,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 17,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 15,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 9,
+    "host": false
    }
   ],
   "guests": [
@@ -28190,13 +28190,18 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 64,
-    "host": false
+    "name": "Chamath Palihapitiya",
+    "dur": 1476,
+    "host": true
    },
    {
     "name": "David Sacks",
     "dur": 1424,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1406,
     "host": true
    },
    {
@@ -28205,14 +28210,9 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1476,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1406,
-    "host": true
+    "name": null,
+    "dur": 64,
+    "host": false
    }
   ],
   "guests": [
@@ -28245,6 +28245,16 @@
     "host": false
    },
    {
+    "name": "David Friedberg",
+    "dur": 815,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1212,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 7,
     "host": false
@@ -28253,6 +28263,16 @@
     "name": null,
     "dur": 13,
     "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1227,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1237,
+    "host": true
    },
    {
     "name": null,
@@ -28268,26 +28288,6 @@
     "name": null,
     "dur": 35,
     "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1212,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1237,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 815,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1227,
-    "host": true
    }
   ],
   "guests": [
@@ -28357,8 +28357,18 @@
     "host": false
    },
    {
+    "name": "David Friedberg",
+    "dur": 1127,
+    "host": true
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 1018,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1198,
     "host": true
    },
    {
@@ -28377,24 +28387,14 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 6,
-    "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1127,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1198,
-    "host": true
-   },
-   {
     "name": "David Sacks",
     "dur": 1130,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 6,
+    "host": false
    }
   ],
   "guests": [
@@ -28425,6 +28425,16 @@
   "chapters": [],
   "speakers": [
    {
+    "name": null,
+    "dur": 32,
+    "host": false
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 886,
+    "host": true
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 1304,
     "host": true
@@ -28441,11 +28451,6 @@
    },
    {
     "name": null,
-    "dur": 32,
-    "host": false
-   },
-   {
-    "name": null,
     "dur": 43,
     "host": false
    },
@@ -28453,11 +28458,6 @@
     "name": null,
     "dur": 55,
     "host": false
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 886,
-    "host": true
    }
   ],
   "guests": [
@@ -28486,8 +28486,28 @@
   "chapters": [],
   "speakers": [
    {
+    "name": null,
+    "dur": 44,
+    "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1546,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 937,
+    "host": true
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 1329,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1395,
     "host": true
    },
    {
@@ -28512,28 +28532,8 @@
    },
    {
     "name": null,
-    "dur": 44,
-    "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1395,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 937,
-    "host": true
-   },
-   {
-    "name": null,
     "dur": 40,
     "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1546,
-    "host": true
    }
   ],
   "guests": [
@@ -28565,23 +28565,23 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1814,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1306,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 970,
     "host": true
    },
    {
+    "name": "Chamath Palihapitiya",
+    "dur": 1814,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 1164,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1306,
     "host": true
    }
   ],
@@ -28607,11 +28607,6 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "Jason Calacanis",
-    "dur": 1195,
-    "host": true
-   },
-   {
     "name": null,
     "dur": 38,
     "host": false
@@ -28622,9 +28617,9 @@
     "host": true
    },
    {
-    "name": null,
-    "dur": 7,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 1195,
+    "host": true
    },
    {
     "name": "David Sacks",
@@ -28635,6 +28630,11 @@
     "name": "David Friedberg",
     "dur": 723,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
    }
   ],
   "guests": [
@@ -28662,14 +28662,9 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 13,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 8,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 1476,
+    "host": true
    },
    {
     "name": "Chamath Palihapitiya",
@@ -28682,14 +28677,19 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1476,
-    "host": true
-   },
-   {
     "name": "David Sacks",
     "dur": 1452,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 13,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 8,
+    "host": false
    }
   ],
   "guests": [
@@ -28722,21 +28722,6 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 11,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 29,
-    "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1603,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1346,
     "host": true
@@ -28750,6 +28735,21 @@
     "name": "Chamath Palihapitiya",
     "dur": 1125,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 11,
+    "host": false
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1603,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 29,
+    "host": false
    }
   ],
   "guests": [
@@ -28778,11 +28778,6 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 31,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 2826,
     "host": true
@@ -28791,6 +28786,11 @@
     "name": "David Sacks",
     "dur": 1441,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 31,
+    "host": false
    },
    {
     "name": "David Friedberg",
@@ -28822,23 +28822,23 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "Jason Calacanis",
-    "dur": 1455,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1356,
-    "host": true
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1365,
     "host": true
    },
    {
+    "name": "Jason Calacanis",
+    "dur": 1455,
+    "host": true
+   },
+   {
     "name": "David Friedberg",
     "dur": 1048,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1356,
     "host": true
    }
   ],
@@ -28931,18 +28931,8 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 13,
-    "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1528,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 820,
+    "name": "Jason Calacanis",
+    "dur": 1421,
     "host": true
    },
    {
@@ -28951,8 +28941,18 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1421,
+    "name": "Chamath Palihapitiya",
+    "dur": 1528,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 13,
+    "host": false
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 820,
     "host": true
    }
   ],
@@ -28980,6 +28980,16 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "David Sacks",
+    "dur": 1036,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 627,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 22,
     "host": false
@@ -28988,6 +28998,16 @@
     "name": null,
     "dur": 31,
     "host": false
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 972,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1406,
+    "host": true
    },
    {
     "name": null,
@@ -29003,26 +29023,6 @@
     "name": null,
     "dur": 24,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 627,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1406,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1036,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 972,
-    "host": true
    }
   ],
   "guests": [
@@ -29053,13 +29053,13 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 69,
-    "host": false
+    "name": "Jason Calacanis",
+    "dur": 1221,
+    "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 1397,
+    "name": "Chamath Palihapitiya",
+    "dur": 1180,
     "host": true
    },
    {
@@ -29068,13 +29068,13 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1221,
-    "host": true
+    "name": null,
+    "dur": 69,
+    "host": false
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1180,
+    "name": "David Sacks",
+    "dur": 1397,
     "host": true
    }
   ],
@@ -29101,6 +29101,26 @@
   "desc": "In this episode, the team recaps their trip to Italy before delving into the Afghanistan situation, discussing how it unfolded. They explore China's potential influence in Afghanistan and its crackdown on IPOs. The end of the rent moratorium, Prop 22's unconstitutionality and the diminishing role of agency are also examined. Finally, they discuss Boston Dynamics, TeslaBot, and Bezos' lawsuits.",
   "chapters": [],
   "speakers": [
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1627,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1303,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1375,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1106,
+    "host": true
+   },
    {
     "name": null,
     "dur": 14,
@@ -29130,26 +29150,6 @@
     "name": null,
     "dur": 8,
     "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1627,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1303,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1375,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1106,
-    "host": true
    }
   ],
   "guests": [
@@ -29181,9 +29181,29 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "Chamath Palihapitiya",
+    "dur": 1487,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1068,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1291,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 27,
     "host": false
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1334,
+    "host": true
    },
    {
     "name": null,
@@ -29204,26 +29224,6 @@
     "name": null,
     "dur": 21,
     "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1291,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1334,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1487,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1068,
-    "host": true
    }
   ],
   "guests": [
@@ -29254,6 +29254,16 @@
   "chapters": [],
   "speakers": [
    {
+    "name": "Jason Calacanis",
+    "dur": 3134,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1380,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 5,
     "host": false
@@ -29267,16 +29277,6 @@
     "name": null,
     "dur": 22,
     "host": false
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1380,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 3134,
-    "host": true
    }
   ],
   "guests": [
@@ -29305,8 +29305,8 @@
   "chapters": [],
   "speakers": [
    {
-    "name": "David Sacks",
-    "dur": 1601,
+    "name": "Chamath Palihapitiya",
+    "dur": 1370,
     "host": true
    },
    {
@@ -29315,8 +29315,8 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 1370,
+    "name": "David Sacks",
+    "dur": 1601,
     "host": true
    },
    {
@@ -29352,6 +29352,21 @@
     "host": false
    },
    {
+    "name": "Chamath Palihapitiya",
+    "dur": 1239,
+    "host": true
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 879,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 999,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 17,
     "host": false
@@ -29362,23 +29377,8 @@
     "host": false
    },
    {
-    "name": "David Sacks",
-    "dur": 999,
-    "host": true
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 879,
-    "host": true
-   },
-   {
     "name": "David Friedberg",
     "dur": 1393,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1239,
     "host": true
    }
   ],
@@ -29418,23 +29418,8 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 26,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 7,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 1099,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 954,
     "host": true
    },
    {
@@ -29443,9 +29428,24 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 26,
+    "host": false
+   },
+   {
     "name": "Chamath Palihapitiya",
     "dur": 813,
     "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 954,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 7,
+    "host": false
    }
   ],
   "guests": [
@@ -29480,13 +29480,13 @@
     "host": true
    },
    {
-    "name": "Chamath Palihapitiya",
-    "dur": 811,
+    "name": "Jason Calacanis",
+    "dur": 1271,
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1271,
+    "name": "Chamath Palihapitiya",
+    "dur": 811,
     "host": true
    },
    {
@@ -29522,13 +29522,8 @@
     "host": false
    },
    {
-    "name": "David Sacks",
-    "dur": 1033,
-    "host": true
-   },
-   {
-    "name": "David Friedberg",
-    "dur": 1255,
+    "name": "Jason Calacanis",
+    "dur": 1344,
     "host": true
    },
    {
@@ -29537,8 +29532,13 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1344,
+    "name": "David Sacks",
+    "dur": 1033,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1255,
     "host": true
    }
   ],
@@ -29571,16 +29571,6 @@
     "host": false
    },
    {
-    "name": "David Friedberg",
-    "dur": 1361,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1143,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1554,
     "host": true
@@ -29588,6 +29578,16 @@
    {
     "name": "Chamath Palihapitiya",
     "dur": 1029,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1361,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1143,
     "host": true
    }
   ],
@@ -29615,23 +29615,13 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 22,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 11,
-    "host": false
-   },
-   {
     "name": "David Sacks",
     "dur": 1313,
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 1442,
+    "name": "David Friedberg",
+    "dur": 1198,
     "host": true
    },
    {
@@ -29640,9 +29630,19 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1198,
+    "name": "Jason Calacanis",
+    "dur": 1442,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 22,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 11,
+    "host": false
    }
   ],
   "guests": [
@@ -29675,6 +29675,11 @@
     "host": false
    },
    {
+    "name": "Chamath Palihapitiya",
+    "dur": 1398,
+    "host": true
+   },
+   {
     "name": "Jason Calacanis",
     "dur": 750,
     "host": true
@@ -29682,11 +29687,6 @@
    {
     "name": "David Friedberg",
     "dur": 862,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1398,
     "host": true
    },
    {
@@ -29719,21 +29719,6 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 141,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 5,
-    "host": false
-   },
-   {
-    "name": "Jason Calacanis",
-    "dur": 1526,
-    "host": true
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1428,
     "host": true
@@ -29744,9 +29729,24 @@
     "host": true
    },
    {
+    "name": null,
+    "dur": 141,
+    "host": false
+   },
+   {
+    "name": "Jason Calacanis",
+    "dur": 1526,
+    "host": true
+   },
+   {
     "name": "David Sacks",
     "dur": 1367,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 5,
+    "host": false
    }
   ],
   "guests": [
@@ -29779,6 +29779,16 @@
     "host": false
    },
    {
+    "name": "Chamath Palihapitiya",
+    "dur": 1060,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1014,
+    "host": true
+   },
+   {
     "name": null,
     "dur": 8,
     "host": false
@@ -29794,18 +29804,8 @@
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 1014,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1604,
-    "host": true
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1060,
     "host": true
    }
   ],
@@ -29835,23 +29835,13 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 14,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 5,
-    "host": false
-   },
-   {
     "name": "Chamath Palihapitiya",
     "dur": 1666,
     "host": true
    },
    {
-    "name": "David Sacks",
-    "dur": 983,
+    "name": "Jason Calacanis",
+    "dur": 977,
     "host": true
    },
    {
@@ -29860,9 +29850,19 @@
     "host": true
    },
    {
-    "name": "Jason Calacanis",
-    "dur": 977,
+    "name": null,
+    "dur": 14,
+    "host": false
+   },
+   {
+    "name": "David Sacks",
+    "dur": 983,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 5,
+    "host": false
    }
   ],
   "guests": [
@@ -29890,24 +29890,14 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 49,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 15,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 1003,
     "host": true
    },
    {
-    "name": "David Friedberg",
-    "dur": 960,
-    "host": true
+    "name": null,
+    "dur": 49,
+    "host": false
    },
    {
     "name": "Chamath Palihapitiya",
@@ -29918,6 +29908,16 @@
     "name": "David Sacks",
     "dur": 1071,
     "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 960,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 15,
+    "host": false
    }
   ],
   "guests": [
@@ -29945,23 +29945,13 @@
   "chapters": [],
   "speakers": [
    {
-    "name": null,
-    "dur": 11,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 15,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 17,
-    "host": false
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 648,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 704,
     "host": true
    },
    {
@@ -29975,21 +29965,31 @@
     "host": false
    },
    {
-    "name": "David Friedberg",
-    "dur": 704,
-    "host": true
+    "name": null,
+    "dur": 11,
+    "host": false
    },
    {
     "name": "Chamath Palihapitiya",
     "dur": 938,
     "host": true
+   },
+   {
+    "name": null,
+    "dur": 15,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 17,
+    "host": false
    }
   ],
   "guests": [
+   "Brad Gerstner",
    null,
    null,
-   null,
-   "Brad Gerstner"
+   null
   ],
   "pai": "Rqq1j0RLnpM",
   "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/Rqq1j0RLnpM/transcript-1.json",
@@ -30017,26 +30017,6 @@
     "host": false
    },
    {
-    "name": null,
-    "dur": 18,
-    "host": false
-   },
-   {
-    "name": null,
-    "dur": 26,
-    "host": false
-   },
-   {
-    "name": "Chamath Palihapitiya",
-    "dur": 1533,
-    "host": true
-   },
-   {
-    "name": "David Sacks",
-    "dur": 1125,
-    "host": true
-   },
-   {
     "name": "Jason Calacanis",
     "dur": 905,
     "host": true
@@ -30045,6 +30025,26 @@
     "name": "David Friedberg",
     "dur": 1075,
     "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1125,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1533,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 18,
+    "host": false
+   },
+   {
+    "name": null,
+    "dur": 26,
+    "host": false
    }
   ],
   "guests": [
