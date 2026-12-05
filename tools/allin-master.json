@@ -1,5 +1,76 @@
 [
  {
+  "num": 299,
+  "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+  "rssTitle": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+  "date": "2026-12-05",
+  "slug": "e299",
+  "type": "weekly",
+  "ytId": "JxMjFeuXS3w",
+  "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3",
+  "duration": 5200,
+  "desc": "Warren Buffett’s legacy offers a masterclass in discipline, humility and staying inside your circle of competence. The besties reflect on durable wealth and how Buffett treated people when nobody was looking. Plus, Jensen Huang’s controversy, Nvidia, chip export policy and national security as geopolitics collides with the AI race. Rapid advances in mathematics and cryptography raise a bigger question: does all software become cybersecurity, and what happens in a world without encryption?",
+  "chapters": [
+   [
+    0,
+    "RIP Warren Buffett: Legacy and lessons"
+   ],
+   [
+    848,
+    "What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI"
+   ],
+   [
+    1773,
+    "Market reaction, Nvidia's new world, open source impact, the truth about chip policy"
+   ],
+   [
+    3355,
+    "Encryption panic: Is AI about to break cryptography?"
+   ]
+  ],
+  "speakers": [
+   {
+    "name": "Jason Calacanis",
+    "dur": 1133,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1152,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 503,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 1465,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 805,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 6,
+    "host": false
+   }
+  ],
+  "guests": [
+   null
+  ],
+  "pai": "8zYAdARxRdO",
+  "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/8zYAdARxRdO/transcript-44043e7e.json",
+  "libsyn": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
+  "guid": "72ae24ca-c363-47c7-bd64-0c6e7239605a",
+  "apple": "1502871393?i=1000805794249",
+  "spotify": "3ygBhGgZvZwqXZoIPOC8pm"
+ },
+ {
   "num": null,
   "title": "Crowdstrike CEO: AI Cyberattack Wave, Hyperspeed Hacks, & The Patching Problem",
   "rssTitle": "CrowdStrike CEO: AI Cyberattack Wave, Hyperspeed Hacks, & The Patching Problem",
