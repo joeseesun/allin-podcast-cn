@@ -1,5 +1,79 @@
 [
  {
+  "num": 300,
+  "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+  "rssTitle": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+  "date": "2026-12-12",
+  "slug": "e300",
+  "type": "weekly",
+  "ytId": "6wnC6cTiHW0",
+  "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E300_Ch.mp3",
+  "duration": 5068,
+  "desc": "Can Washington regulate open source AI without handing more power to a few approved companies and clouds? The besties debate why cheaper, customizable open models are gaining enterprise share, and how safety and KYC rules could push investment and talent overseas. Plus, Nvidia’s chip tracking and compliance strategy, data center growth, recession risk, Fed hikes, and potential AI debt contagion.",
+  "chapters": [
+   [
+    0,
+    "Episode 300 and Dario wins TIME Person of the Year!"
+   ],
+   [
+    247,
+    "Open source surging vs closed model token usage and spend"
+   ],
+   [
+    1005,
+    "Anthropic's power grab, the end of open source?"
+   ],
+   [
+    2653,
+    "Massive negative impact of potential open source restrictions"
+   ],
+   [
+    3311,
+    "Nvidia's new business model: end-to-end compliance and ownership for chip tracking, datacenter/national security hypocrisy"
+   ],
+   [
+    3931,
+    "Recession risk, Fed hikes again, AI debt contagion?"
+   ]
+  ],
+  "speakers": [
+   {
+    "name": "Jason Calacanis",
+    "dur": 1439,
+    "host": true
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 1084,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1796,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 641,
+    "host": true
+   },
+   {
+    "name": null,
+    "dur": 22,
+    "host": false
+   }
+  ],
+  "guests": [
+   null
+  ],
+  "pai": "mIin9omks6p",
+  "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/mIin9omks6p/transcript-900f533e.json",
+  "libsyn": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk",
+  "guid": "5c7ecbc1-3889-43da-bb5e-ae734bf03240",
+  "apple": "1502871393?i=1000807069725",
+  "spotify": "5Lxs93aQ4CjKs0IIzeJRB3"
+ },
+ {
   "num": 299,
   "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
   "rssTitle": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
