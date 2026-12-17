@@ -1,5 +1,76 @@
 [
  {
+  "num": null,
+  "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+  "rssTitle": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+  "date": "2026-12-16",
+  "slug": "andy-jassy-amazons-ai-buildout-1t-aws",
+  "type": "interview",
+  "ytId": "cvQpGNXe4kw",
+  "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/AUDIO_100_Andy_Jassy_INT.mp3",
+  "duration": 3991,
+  "desc": "Why does Andy Jassy think nearly every application must be rebuilt for AI agents? Amazon’s CEO lays out how smaller teams are changing software development and why lowering inference costs is critical. Jassy and Jason Calacanis discuss Amazon’s full-stack AI strategy across chips, infrastructure, models and applications, plus data centers, power, cybersecurity, NYC regulation and the stakes for open models: “Having all that power invested in just a couple companies is very dangerous.”",
+  "chapters": [
+   [
+    0,
+    "Amazon CEO Andy Jassy joins Friedberg!"
+   ],
+   [
+    85,
+    "Building AWS and Who Wins Enterprise AI"
+   ],
+   [
+    534,
+    "How AI Is Rewriting Software Engineering"
+   ],
+   [
+    797,
+    "Amazon's AI Stack and the $220B Infrastructure Bet"
+   ],
+   [
+    1348,
+    "Power Limits, Data Center Backlash, and the China Race"
+   ],
+   [
+    1995,
+    "AI's Near-Term Risk: Cybersecurity and Quantum"
+   ],
+   [
+    2453,
+    "Open vs. Closed Models: Who Controls AI?"
+   ],
+   [
+    2836,
+    "NYC vs Amazon"
+   ],
+   [
+    3464,
+    "How Amazon Picks Big Bets and Knows When to Quit"
+   ]
+  ],
+  "speakers": [
+   {
+    "name": "Jason Calacanis",
+    "dur": 677,
+    "host": true
+   },
+   {
+    "name": "Andy Jassy",
+    "dur": 3266,
+    "host": false
+   }
+  ],
+  "guests": [
+   "Andy Jassy"
+  ],
+  "pai": "8VmvnrztnF3",
+  "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/8VmvnrztnF3/transcript-576aea90.json",
+  "libsyn": "https://allinchamathjason.libsyn.com/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+  "guid": "2be9e3fa-fac9-46bc-bdf3-0787b6ac11d2",
+  "apple": "1502871393?i=1000807877812",
+  "spotify": "5b4TaJKew1GbKaFbIMRlLM"
+ },
+ {
   "num": 300,
   "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
   "rssTitle": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
