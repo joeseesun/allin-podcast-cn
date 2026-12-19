@@ -1,5 +1,80 @@
 [
  {
+  "num": 301,
+  "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+  "rssTitle": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+  "date": "2026-12-19",
+  "slug": "e301",
+  "type": "weekly",
+  "ytId": "5MY_uE3aTmk",
+  "audio": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3",
+  "duration": 4662,
+  "desc": "Howard Lutnick’s Senate hearing puts the presumption of guilt under the microscope, as the besties examine his detailed rebuttal to export-control and chip-smuggling accusations. They debate slowing China versus building US compute, energy and infrastructure, Mamdani’s NYC win over Amazon on DSP drivers, and Warren Buffett’s leaked $160 billion will, from inheritance to tax-exempt NGOs and measurable living philanthropy.",
+  "chapters": [
+   [
+    0,
+    "Bestie intros!"
+   ],
+   [
+    20,
+    "Lutnick's Senate hearing, the \"guilty until innocent\" problem"
+   ],
+   [
+    1402,
+    "China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction"
+   ],
+   [
+    2435,
+    "Mamdani scores big win over Amazon in NYC over DSP drivers"
+   ],
+   [
+    2995,
+    "Reacting to Warren Buffett's leaked $160B will"
+   ]
+  ],
+  "speakers": [
+   {
+    "name": "Jason Calacanis",
+    "dur": 1344,
+    "host": true
+   },
+   {
+    "name": "David Sacks",
+    "dur": 1251,
+    "host": true
+   },
+   {
+    "name": "Elizabeth Warren",
+    "dur": 153,
+    "host": false
+   },
+   {
+    "name": "Chamath Palihapitiya",
+    "dur": 940,
+    "host": true
+   },
+   {
+    "name": "David Friedberg",
+    "dur": 865,
+    "host": true
+   },
+   {
+    "name": "Nick Calacanis",
+    "dur": 1,
+    "host": true
+   }
+  ],
+  "guests": [
+   "Elizabeth Warren"
+  ],
+  "pai": "GIADHdDZdUu",
+  "transcriptURL": "https://data-1.podcastai.com/shows/WUw88XQXRpWQRwEBYvgTAC/episodes/GIADHdDZdUu/transcript-3e0217a4.json",
+  "libsyn": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
+  "guid": "d9f3c696-ac10-49e2-a5a7-b86cae0625cb",
+  "apple": "1502871393?i=1000808330823",
+  "spotify": "2AtuHLbkXN1gwQXgDr6iC3"
+ },
+ {
   "num": null,
   "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
   "rssTitle": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
